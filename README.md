@@ -142,10 +142,10 @@ Questions about the XGS drivers are best asked in [the project's Discussions](ht
 ## Recently merged
 
 <!-- merged starts -->
-- [Site: a badge its host does not serve is taken from its last good copy](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1209) — **os-xgs-npu**, 21 Nov
-- [install.sh installs Apache and ModSecurity where they are not there](https://github.com/AbdelmonemAwad/os-modsecurity/pull/2) — **os-modsecurity**, 20 Nov
-- [Release 0.2.0-alpha.1](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1207) — **os-xgs-npu**, 20 Nov
-- [The plan's new plugins join XGS: Updates, Problem Reports and About](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1206) — **os-xgs-npu**, 20 Nov
-- [Phase 1: sites behind a web application firewall - ModSecurity and the OWASP Core Rule Set](https://github.com/AbdelmonemAwad/os-modsecurity/pull/1) — **os-modsecurity**, 20 Nov
-- [os-modsecurity phase 1: sites published through ModSecurity and the Core Rule Set, in Arabic](https://github.com/AbdelmonemAwad/opnsense-arabic/pull/92) — **opnsense-arabic**, 20 Nov
+- [Support bundle faults from an XGS 87](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1213) — **os-xgs-npu**, 22 Nov
+- [Port groups for the XGS 87 to 138; the XGS 87 drawn from its back](https://github.com/AbdelmonemAwad/os-linkhealth/pull/61) — **os-linkhealth**, 22 Nov
+- [First boot: the XGS 87's WAN on Port2](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1212) — **os-xgs-npu**, 22 Nov
+- [os-xgs-npu: the management link in a bridge, in Arabic](https://github.com/AbdelmonemAwad/opnsense-arabic/pull/95) — **opnsense-arabic**, 22 Nov
+- [Show the last run of os-xgs-npu's own modules](https://github.com/AbdelmonemAwad/os-kernelfollow/pull/20) — **os-kernelfollow**, 22 Nov
+- [os-linkhealth: the XGS 87 to 138 port groups and the XGS 87's back panel, in Arabic](https://github.com/AbdelmonemAwad/opnsense-arabic/pull/94) — **opnsense-arabic**, 22 Nov
 <!-- merged ends -->
