@@ -142,10 +142,10 @@ Questions about the XGS drivers are best asked in [the project's Discussions](ht
 ## Recently merged
 
 <!-- merged starts -->
+- [Release 0.2.0-alpha.1.1](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1215) — **os-xgs-npu**, 23 Nov
+- [The XGS 87's eMMC as the system disk](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1214) — **os-xgs-npu**, 23 Nov
+- [Every image carries the XGS 87's eMMC driver, built for its own kernel](https://github.com/AbdelmonemAwad/xgs-image-builder/pull/77) — **xgs-image-builder**, 23 Nov
 - [Support bundle faults from an XGS 87](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1213) — **os-xgs-npu**, 22 Nov
 - [Port groups for the XGS 87 to 138; the XGS 87 drawn from its back](https://github.com/AbdelmonemAwad/os-linkhealth/pull/61) — **os-linkhealth**, 22 Nov
 - [First boot: the XGS 87's WAN on Port2](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1212) — **os-xgs-npu**, 22 Nov
-- [os-xgs-npu: the management link in a bridge, in Arabic](https://github.com/AbdelmonemAwad/opnsense-arabic/pull/95) — **opnsense-arabic**, 22 Nov
-- [Show the last run of os-xgs-npu's own modules](https://github.com/AbdelmonemAwad/os-kernelfollow/pull/20) — **os-kernelfollow**, 22 Nov
-- [os-linkhealth: the XGS 87 to 138 port groups and the XGS 87's back panel, in Arabic](https://github.com/AbdelmonemAwad/opnsense-arabic/pull/94) — **opnsense-arabic**, 22 Nov
 <!-- merged ends -->
