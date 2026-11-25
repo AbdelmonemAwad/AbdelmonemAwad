@@ -142,10 +142,10 @@ Questions about the XGS drivers are best asked in [the project's Discussions](ht
 ## Recently merged
 
 <!-- merged starts -->
+- [flow_exclude.php: the minute's run waits while a firmware update replaces OPNsense's files](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1223) — **os-xgs-npu**, 25 Nov
+- [npunwa.c: a carrier up names the same address again without calling it a move](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1222) — **os-xgs-npu**, 25 Nov
+- [Reporter: a port check behind the switch said once, and a panic saved at the next boot not filed as a restart](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1221) — **os-xgs-npu**, 25 Nov
+- [ar_SA.po: three dead entries that named the vendor's product](https://github.com/AbdelmonemAwad/opnsense-arabic/pull/96) — **opnsense-arabic**, 25 Nov
 - [Release 0.2.0-alpha.1.1](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1215) — **os-xgs-npu**, 23 Nov
 - [The XGS 87's eMMC as the system disk](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1214) — **os-xgs-npu**, 23 Nov
-- [Every image carries the XGS 87's eMMC driver, built for its own kernel](https://github.com/AbdelmonemAwad/xgs-image-builder/pull/77) — **xgs-image-builder**, 23 Nov
-- [Support bundle faults from an XGS 87](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1213) — **os-xgs-npu**, 22 Nov
-- [Port groups for the XGS 87 to 138; the XGS 87 drawn from its back](https://github.com/AbdelmonemAwad/os-linkhealth/pull/61) — **os-linkhealth**, 22 Nov
-- [First boot: the XGS 87's WAN on Port2](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1212) — **os-xgs-npu**, 22 Nov
 <!-- merged ends -->
