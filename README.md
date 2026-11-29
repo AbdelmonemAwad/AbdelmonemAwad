@@ -142,10 +142,10 @@ Questions about the XGS drivers are best asked in [the project's Discussions](ht
 ## Recently merged
 
 <!-- merged starts -->
+- [Release 0.2.0-alpha.1.3](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1232) — **os-xgs-npu**, 28 Nov
+- [npuep: a panic on reload - the module stays loaded once an IPsec association has been given its transform](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1231) — **os-xgs-npu**, 28 Nov
 - [npuep, octep, fchemmc: each says at attach which project it comes from, its copyright and its licence](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1226) — **os-xgs-npu**, 25 Nov
 - [Release 0.2.0-alpha.1.2](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1224) — **os-xgs-npu**, 25 Nov
 - [flow_exclude.php: the minute's run waits while a firmware update replaces OPNsense's files](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1223) — **os-xgs-npu**, 25 Nov
 - [npunwa.c: a carrier up names the same address again without calling it a move](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1222) — **os-xgs-npu**, 25 Nov
-- [Reporter: a port check behind the switch said once, and a panic saved at the next boot not filed as a restart](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1221) — **os-xgs-npu**, 25 Nov
-- [ar_SA.po: three dead entries that named the vendor's product](https://github.com/AbdelmonemAwad/opnsense-arabic/pull/96) — **opnsense-arabic**, 25 Nov
 <!-- merged ends -->
