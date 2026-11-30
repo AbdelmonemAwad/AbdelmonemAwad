@@ -142,10 +142,10 @@ Questions about the XGS drivers are best asked in [the project's Discussions](ht
 ## Recently merged
 
 <!-- merged starts -->
-- [Release 0.2.0-alpha.1.3](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1232) — **os-xgs-npu**, 28 Nov
-- [npuep: a panic on reload - the module stays loaded once an IPsec association has been given its transform](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1231) — **os-xgs-npu**, 28 Nov
-- [npuep, octep, fchemmc: each says at attach which project it comes from, its copyright and its licence](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1226) — **os-xgs-npu**, 25 Nov
-- [Release 0.2.0-alpha.1.2](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1224) — **os-xgs-npu**, 25 Nov
-- [flow_exclude.php: the minute's run waits while a firmware update replaces OPNsense's files](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1223) — **os-xgs-npu**, 25 Nov
-- [npunwa.c: a carrier up names the same address again without calling it a move](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1222) — **os-xgs-npu**, 25 Nov
+- [Phase 1: PIM-SM multicast routing set from a page](https://github.com/AbdelmonemAwad/os-pimd/pull/1) — **os-pimd**, 30 Nov
+- [Reporter: an orderly reboot told without the clock, and the boot's reset record kept](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1242) — **os-xgs-npu**, 30 Nov
+- [Phase 0's measurements of the switch's queues, and how a followed limit behaves](https://github.com/AbdelmonemAwad/os-trafficpriority/pull/9) — **os-trafficpriority**, 30 Nov
+- [Phase 2: the Incidents tab, rule exclusions, each site's own limits](https://github.com/AbdelmonemAwad/os-modsecurity/pull/4) — **os-modsecurity**, 30 Nov
+- [Switch tool: the pause off with a port's limit, every register compared, a class's count from its load](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1241) — **os-xgs-npu**, 30 Nov
+- [Phase 1: a group reaches Guacamole on another host, signed in by the firewall](https://github.com/AbdelmonemAwad/os-clientless/pull/1) — **os-clientless**, 30 Nov
 <!-- merged ends -->
