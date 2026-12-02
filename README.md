@@ -142,10 +142,10 @@ Questions about the XGS drivers are best asked in [the project's Discussions](ht
 ## Recently merged
 
 <!-- merged starts -->
-- [Phase 1: PIM-SM multicast routing set from a page](https://github.com/AbdelmonemAwad/os-pimd/pull/1) — **os-pimd**, 30 Nov
-- [Reporter: an orderly reboot told without the clock, and the boot's reset record kept](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1242) — **os-xgs-npu**, 30 Nov
-- [Phase 0's measurements of the switch's queues, and how a followed limit behaves](https://github.com/AbdelmonemAwad/os-trafficpriority/pull/9) — **os-trafficpriority**, 30 Nov
-- [Phase 2: the Incidents tab, rule exclusions, each site's own limits](https://github.com/AbdelmonemAwad/os-modsecurity/pull/4) — **os-modsecurity**, 30 Nov
-- [Switch tool: the pause off with a port's limit, every register compared, a class's count from its load](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1241) — **os-xgs-npu**, 30 Nov
-- [Phase 1: a group reaches Guacamole on another host, signed in by the firewall](https://github.com/AbdelmonemAwad/os-clientless/pull/1) — **os-clientless**, 30 Nov
+- [A plugin's release pull request reports its own checks: the dispatched run's jobs as commit statuses](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1254) — **os-xgs-npu**, 01 Dec
+- [tools/behaviour: a runner for the plugins' behaviour tests, the box kept and put back](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1253) — **os-xgs-npu**, 01 Dec
+- [contract.json, and the contract and family checks: what the plugin relies on in OPNsense, and its models](https://github.com/AbdelmonemAwad/os-whoisonline/pull/3) — **os-whoisonline** and 23 more, 01 Dec
+- [What each plugin relies on in OPNsense, read against every new release: contract.json, its scan and its check](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1252) — **os-xgs-npu**, 01 Dec
+- [One source for the family and the models, and the eight new plugins on every list](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1251) — **os-xgs-npu**, 01 Dec
+- [Drivers: the connection entry's size has a budget the build holds](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1250) — **os-xgs-npu**, 01 Dec
 <!-- merged ends -->
