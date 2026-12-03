@@ -142,10 +142,10 @@ Questions about the XGS drivers are best asked in [the project's Discussions](ht
 ## Recently merged
 
 <!-- merged starts -->
-- [A plugin's release pull request reports its own checks: the dispatched run's jobs as commit statuses](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1254) — **os-xgs-npu**, 01 Dec
-- [tools/behaviour: a runner for the plugins' behaviour tests, the box kept and put back](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1253) — **os-xgs-npu**, 01 Dec
-- [contract.json, and the contract and family checks: what the plugin relies on in OPNsense, and its models](https://github.com/AbdelmonemAwad/os-whoisonline/pull/3) — **os-whoisonline** and 23 more, 01 Dec
-- [What each plugin relies on in OPNsense, read against every new release: contract.json, its scan and its check](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1252) — **os-xgs-npu**, 01 Dec
-- [One source for the family and the models, and the eight new plugins on every list](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1251) — **os-xgs-npu**, 01 Dec
-- [Drivers: the connection entry's size has a budget the build holds](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1250) — **os-xgs-npu**, 01 Dec
+- [CONTRIBUTING: the house style; pkg-descr: the official source and its notice](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1272) — **os-xgs-npu**, 03 Dec
+- [Release 0.2.0-alpha.2](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1270) — **os-xgs-npu**, 03 Dec
+- [Origin lines in every source file's header, and the doc citations moved with them](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1269) — **os-xgs-npu**, 03 Dec
+- [check-soak-record.py: a change confined to a gated file's comments needs no soak record](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1268) — **os-xgs-npu**, 03 Dec
+- [Plugin pages: the seven plugins first released on 2026-12-02 show v1.0.0 and the day](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1267) — **os-xgs-npu**, 03 Dec
+- [Official source and credit: the README's notice, NOTICE, npuforge.org's notice page, and the origin lines in check-headers.py](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1266) — **os-xgs-npu**, 02 Dec
 <!-- merged ends -->
