@@ -142,10 +142,10 @@ Questions about the XGS drivers are best asked in [the project's Discussions](ht
 ## Recently merged
 
 <!-- merged starts -->
+- [Release 0.2.0-alpha.3](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1274) — **os-xgs-npu**, 05 Dec
+- [Fall back to kernel.old at boot; a signed module library for every kernel](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1273) — **os-xgs-npu**, 05 Dec
+- [os-xgs-npu: the Updates page says where the driver module came from](https://github.com/AbdelmonemAwad/opnsense-arabic/pull/102) — **opnsense-arabic**, 05 Dec
+- [Images carry the module library; a newer kernel gets images of its own](https://github.com/AbdelmonemAwad/xgs-image-builder/pull/80) — **xgs-image-builder**, 05 Dec
 - [CONTRIBUTING: the house style; pkg-descr: the official source and its notice](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1272) — **os-xgs-npu**, 03 Dec
 - [Release 0.2.0-alpha.2](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1270) — **os-xgs-npu**, 03 Dec
-- [Origin lines in every source file's header, and the doc citations moved with them](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1269) — **os-xgs-npu**, 03 Dec
-- [check-soak-record.py: a change confined to a gated file's comments needs no soak record](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1268) — **os-xgs-npu**, 03 Dec
-- [Plugin pages: the seven plugins first released on 2026-12-02 show v1.0.0 and the day](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1267) — **os-xgs-npu**, 03 Dec
-- [Official source and credit: the README's notice, NOTICE, npuforge.org's notice page, and the origin lines in check-headers.py](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1266) — **os-xgs-npu**, 02 Dec
 <!-- merged ends -->
