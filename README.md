@@ -38,7 +38,7 @@ Install OPNsense on a Sophos XGS and it boots with **no network interfaces at al
 
 - **Fast, and still a firewall.** Block lists, JA4 fingerprints, IPsec policies, the Traffic Shaper and the Captive Portal still decide over a connection in hardware, and with Inspect, then hardware, Suricata sees each connection's start before the coprocessor carries the rest.
 - **Two roads onto an appliance.** A ready-made image with every release, or one built to order in the browser, and a guide from nothing to the first sign-in. Updates come from its own page in OPNsense.
-- **Owners run it too.** It is an alpha: the XGS 136 and the XGS 3300 run here, the XGS 107, 126, 2100 and 3100 run for their owners, and every other model installs and checks its own ports, untested until someone reports back. [Tell me how yours goes.](https://github.com/AbdelmonemAwad/os-xgs-npu/issues/new?template=appliance.yml)
+- **Owners run it too.** It is an alpha: the XGS 136 and the XGS 3300 run here, the XGS 87, 107, 126, 2100 and 3100 run for their owners, and every other model installs and checks its own ports, untested until someone reports back. [Tell me how yours goes.](https://github.com/AbdelmonemAwad/os-xgs-npu/issues/new?template=appliance.yml)
 - **It keeps its own score.** Every figure has a page saying how it was measured, and the completion figures went down when the discoveries were found. Both appliances stand at 97 %.
 
 > The repository went public on 25 September 2026; the work behind it took close to two years.
@@ -69,7 +69,7 @@ https://github.com/user-attachments/assets/34088171-7f00-4428-b6f5-7cd9e24134f1
 
 ## OPNsense plugins
 
-Fifteen plugins, BSD-2 licensed and packaged as FreeBSD ports. Each works on its own. With os-xgs-npu installed, their pages join the XGS section of the menu, and the project's own update keeps them current and adds the ones that suit the appliance.
+Twenty-two plugins, BSD-2 licensed and packaged as FreeBSD ports. Each works on its own. With os-xgs-npu installed, their pages join the XGS section of the menu, and the project's own update keeps them current and adds the ones that suit the appliance.
 
 <div align="center">
 
@@ -90,10 +90,17 @@ Fifteen plugins, BSD-2 licensed and packaged as FreeBSD ports. Each works on its
 | **[os-useridentity](https://github.com/AbdelmonemAwad/os-useridentity)** | who is behind an address, from Active Directory, RADIUS and the captive portal, as pf tables per user and group |
 | **[os-quota](https://github.com/AbdelmonemAwad/os-quota)** | volume and time quotas per host, enforced by a block at the limit |
 | **[os-modsecurity](https://github.com/AbdelmonemAwad/os-modsecurity)** | a web application firewall for published sites: ModSecurity and the OWASP Core Rule Set |
+| **[os-configaudit](https://github.com/AbdelmonemAwad/os-configaudit)** | a read-only audit of the firewall's configuration against 26 checks, with a score and a link to the page that fixes each finding |
+| **[os-whoisonline](https://github.com/AbdelmonemAwad/os-whoisonline)** | one table of who is connected through the captive portal, OpenVPN, IPsec and WireGuard, and a disconnect where the service has one |
+| **[os-hotspotpolicy](https://github.com/AbdelmonemAwad/os-hotspotpolicy)** | one policy per captive portal zone, for where its clients may go and a download and upload limit per client |
+| **[os-filetypes](https://github.com/AbdelmonemAwad/os-filetypes)** | programs, scripts, archives, macro documents, PDFs and Android packages allowed, logged or blocked by Suricata rules it writes |
+| **[os-sflow](https://github.com/AbdelmonemAwad/os-sflow)** | interface counters sent to up to two sFlow collectors, with what the coprocessor forwards included |
+| **[os-pimd](https://github.com/AbdelmonemAwad/os-pimd)** | IPv4 multicast routing between the firewall's networks with pimd (PIM-SM) |
+| **[os-clientless](https://github.com/AbdelmonemAwad/os-clientless)** | browser access to an Apache Guacamole server for one OPNsense group, checked against the firewall's own authentication |
 
 </div>
 
-Planned, opened on 16 November: [TLS inspection](https://github.com/AbdelmonemAwad/os-tlsinspect), [a configuration audit](https://github.com/AbdelmonemAwad/os-configaudit), [who is online](https://github.com/AbdelmonemAwad/os-whoisonline), [file types](https://github.com/AbdelmonemAwad/os-filetypes), [a policy per hotspot zone](https://github.com/AbdelmonemAwad/os-hotspotpolicy), [OpenWISP](https://github.com/AbdelmonemAwad/os-openwisp), [PIM-SM multicast routing](https://github.com/AbdelmonemAwad/os-pimd), [sandbox submission](https://github.com/AbdelmonemAwad/os-sandbox), [sFlow](https://github.com/AbdelmonemAwad/os-sflow) and [clientless access](https://github.com/AbdelmonemAwad/os-clientless).
+Planned, opened on 16 November: [TLS inspection](https://github.com/AbdelmonemAwad/os-tlsinspect), [sandbox submission](https://github.com/AbdelmonemAwad/os-sandbox) and [OpenWISP](https://github.com/AbdelmonemAwad/os-openwisp).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
