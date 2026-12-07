@@ -149,10 +149,10 @@ Questions about the XGS drivers are best asked in [the project's Discussions](ht
 ## Recently merged
 
 <!-- merged starts -->
-- [Release 0.2.0-alpha.3](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1274) — **os-xgs-npu**, 05 Dec
-- [Fall back to kernel.old at boot; a signed module library for every kernel](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1273) — **os-xgs-npu**, 05 Dec
-- [os-xgs-npu: the Updates page says where the driver module came from](https://github.com/AbdelmonemAwad/opnsense-arabic/pull/102) — **opnsense-arabic**, 05 Dec
-- [Images carry the module library; a newer kernel gets images of its own](https://github.com/AbdelmonemAwad/xgs-image-builder/pull/80) — **xgs-image-builder**, 05 Dec
-- [CONTRIBUTING: the house style; pkg-descr: the official source and its notice](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1272) — **os-xgs-npu**, 03 Dec
-- [Release 0.2.0-alpha.2](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1270) — **os-xgs-npu**, 03 Dec
+- [XGS: Updates: a release's changes are the bullets under its headings, each whole](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1300) — **os-xgs-npu**, 07 Dec
+- [Release 0.2.0-alpha.3.1](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1295) — **os-xgs-npu**, 07 Dec
+- [npuforge.org/official/: "Is your copy official?", in English and Arabic](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1283) — **os-xgs-npu**, 07 Dec
+- [Problem reporter: a duplicate IPv6 address on the owner's network is not the driver's](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1294) — **os-xgs-npu**, 07 Dec
+- [Drivers and the Flows page: the coprocessor's count named for what it counts](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1293) — **os-xgs-npu**, 07 Dec
+- [npuep: a front port that hears nothing addressed to it has its address named again, and one up at bring-up is seen to come up](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1292) — **os-xgs-npu**, 07 Dec
 <!-- merged ends -->
