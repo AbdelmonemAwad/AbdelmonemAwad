@@ -149,10 +149,10 @@ Questions about the XGS drivers are best asked in [the project's Discussions](ht
 ## Recently merged
 
 <!-- merged starts -->
+- [CONTRIBUTING: small tasks for a first contribution; the monthly page review labelled good first issue](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1313) — **os-xgs-npu**, 10 Dec
+- [AUTHORS: name the first outside contributor](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1312) — **os-xgs-npu**, 10 Dec
+- [website: send X-Frame-Options: DENY with every page](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1310) — **os-xgs-npu**, 10 Dec
 - [upstream.yml: the read of a new release's kernel parses; every shell step checked](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1306) — **os-xgs-npu**, 08 Dec
 - [compat: 26.7.11 on both boards; the record tells a library module from a build](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1305) — **os-xgs-npu**, 08 Dec
 - [XGS: Updates: a release's changes are the bullets under its headings, each whole](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1300) — **os-xgs-npu**, 07 Dec
-- [Release 0.2.0-alpha.3.1](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1295) — **os-xgs-npu**, 07 Dec
-- [npuforge.org/official/: "Is your copy official?", in English and Arabic](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1283) — **os-xgs-npu**, 07 Dec
-- [Problem reporter: a duplicate IPv6 address on the owner's network is not the driver's](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1294) — **os-xgs-npu**, 07 Dec
 <!-- merged ends -->
