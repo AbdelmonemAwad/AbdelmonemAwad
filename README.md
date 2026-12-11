@@ -149,10 +149,10 @@ Questions about the XGS drivers are best asked in [the project's Discussions](ht
 ## Recently merged
 
 <!-- merged starts -->
-- [CONTRIBUTING: small tasks for a first contribution; the monthly page review labelled good first issue](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1313) — **os-xgs-npu**, 10 Dec
-- [AUTHORS: name the first outside contributor](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1312) — **os-xgs-npu**, 10 Dec
-- [website: send X-Frame-Options: DENY with every page](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1310) — **os-xgs-npu**, 10 Dec
-- [upstream.yml: the read of a new release's kernel parses; every shell step checked](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1306) — **os-xgs-npu**, 08 Dec
-- [compat: 26.7.11 on both boards; the record tells a library module from a build](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1305) — **os-xgs-npu**, 08 Dec
-- [XGS: Updates: a release's changes are the bullets under its headings, each whole](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1300) — **os-xgs-npu**, 07 Dec
+- [README: a Contributors section, each with their account's picture; AUTHORS: jay23606](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1332) — **os-xgs-npu**, 11 Dec
+- [verify.sh: the copy that ran named in its first section, and a driver built by hand said to be one](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1330) — **os-xgs-npu**, 11 Dec
+- [Management-port check: no MGMT wording where no host port is there to keep apart, and more virtual interfaces left out](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1329) — **os-xgs-npu**, 11 Dec
+- [install/verify.sh: on plain FreeBSD, what loads amdtemp at boot is looked for where FreeBSD loads it, not in OPNsense's configuration](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1331) — **os-xgs-npu**, 11 Dec
+- [install/verify.sh: on plain FreeBSD, OPNsense's boot hooks and /boot/modules are a note, not a failure of the chain](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1328) — **os-xgs-npu**, 11 Dec
+- [tests: make check runs the whole suite, and CI measures its Python coverage](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1324) — **os-xgs-npu**, 11 Dec
 <!-- merged ends -->
