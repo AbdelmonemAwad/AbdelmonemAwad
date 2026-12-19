@@ -149,10 +149,10 @@ Questions about the XGS drivers are best asked in [the project's Discussions](ht
 ## Recently merged
 
 <!-- merged starts -->
-- [README: a Contributors section, each with their account's picture; AUTHORS: jay23606](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1332) — **os-xgs-npu**, 11 Dec
-- [verify.sh: the copy that ran named in its first section, and a driver built by hand said to be one](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1330) — **os-xgs-npu**, 11 Dec
-- [Management-port check: no MGMT wording where no host port is there to keep apart, and more virtual interfaces left out](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1329) — **os-xgs-npu**, 11 Dec
-- [install/verify.sh: on plain FreeBSD, what loads amdtemp at boot is looked for where FreeBSD loads it, not in OPNsense's configuration](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1331) — **os-xgs-npu**, 11 Dec
-- [install/verify.sh: on plain FreeBSD, OPNsense's boot hooks and /boot/modules are a note, not a failure of the chain](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1328) — **os-xgs-npu**, 11 Dec
-- [tests: make check runs the whole suite, and CI measures its Python coverage](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1324) — **os-xgs-npu**, 11 Dec
+- [The Arabic review of 2026-12-19: terms, writing rules, controls named as the page shows them, and a terms check](https://github.com/AbdelmonemAwad/opnsense-arabic/pull/106) — **opnsense-arabic**, 19 Dec
+- [workflows: two spaces before the version comment of every pinned action](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1361) — **os-xgs-npu**, 19 Dec
+- [reproduce.py: a download whose failure passes is tried again](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1360) — **os-xgs-npu**, 19 Dec
+- [plugin-headers.yml asks every plugin for its origin lines too](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1359) — **os-xgs-npu**, 19 Dec
+- [Origin lines made stricter, and the notices with them](https://github.com/AbdelmonemAwad/os-whoisonline/pull/11) — **os-whoisonline** and 23 more, 19 Dec
+- [selfcheck/generate.py: the files it writes from a template carry the origin lines](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1358) — **os-xgs-npu**, 19 Dec
 <!-- merged ends -->
