@@ -149,10 +149,10 @@ Questions about the XGS drivers are best asked in [the project's Discussions](ht
 ## Recently merged
 
 <!-- merged starts -->
-- [The Arabic review of 2026-12-19: terms, writing rules, controls named as the page shows them, and a terms check](https://github.com/AbdelmonemAwad/opnsense-arabic/pull/106) — **opnsense-arabic**, 19 Dec
-- [workflows: two spaces before the version comment of every pinned action](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1361) — **os-xgs-npu**, 19 Dec
-- [reproduce.py: a download whose failure passes is tried again](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1360) — **os-xgs-npu**, 19 Dec
-- [plugin-headers.yml asks every plugin for its origin lines too](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1359) — **os-xgs-npu**, 19 Dec
-- [Origin lines made stricter, and the notices with them](https://github.com/AbdelmonemAwad/os-whoisonline/pull/11) — **os-whoisonline** and 23 more, 19 Dec
-- [selfcheck/generate.py: the files it writes from a template carry the origin lines](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1358) — **os-xgs-npu**, 19 Dec
+- [Release 0.2.0-alpha.4.2](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1371) — **os-xgs-npu**, 20 Dec
+- [bringup.sh: nothing read from BAR2 before the readiness magic](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1372) — **os-xgs-npu**, 20 Dec
+- [bringup.sh, recover.sh: a vendor version 21 boot waiting for the host](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1370) — **os-xgs-npu**, 19 Dec
+- [bootscreen.py: the start right after rc.boot.d/var too](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1369) — **os-xgs-npu**, 19 Dec
+- [Release 0.2.0-alpha.4.1](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1365) — **os-xgs-npu**, 19 Dec
+- [octep: a fast path of vendor version 21 is not asked the heartbeat, which it has no answer to (#1362)](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1364) — **os-xgs-npu**, 19 Dec
 <!-- merged ends -->
