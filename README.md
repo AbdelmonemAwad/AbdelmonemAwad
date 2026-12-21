@@ -149,10 +149,10 @@ Questions about the XGS drivers are best asked in [the project's Discussions](ht
 ## Recently merged
 
 <!-- merged starts -->
-- [Release 0.2.0-alpha.4.2](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1371) — **os-xgs-npu**, 20 Dec
-- [bringup.sh: nothing read from BAR2 before the readiness magic](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1372) — **os-xgs-npu**, 20 Dec
-- [bringup.sh, recover.sh: a vendor version 21 boot waiting for the host](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1370) — **os-xgs-npu**, 19 Dec
-- [bootscreen.py: the start right after rc.boot.d/var too](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1369) — **os-xgs-npu**, 19 Dec
-- [Release 0.2.0-alpha.4.1](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1365) — **os-xgs-npu**, 19 Dec
-- [octep: a fast path of vendor version 21 is not asked the heartbeat, which it has no answer to (#1362)](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1364) — **os-xgs-npu**, 19 Dec
+- [The Arabic of 191 new strings: the owner survey, plan 3.11, the status light and the held RADIUS clients](https://github.com/AbdelmonemAwad/opnsense-arabic/pull/108) — **opnsense-arabic**, 21 Dec
+- [website, relay: wrangler named at one exact version, which Dependabot moves](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1389) — **os-xgs-npu**, 21 Dec
+- [README: what the project is first, installing before the measurements](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1387) — **os-xgs-npu**, 21 Dec
+- [Release 0.2.0-alpha.4.3](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1385) — **os-xgs-npu**, 20 Dec
+- [bringup.sh: NetAgent waited for up to 120 s, not 40](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1383) — **os-xgs-npu**, 20 Dec
+- [reporter: an update that stopped before this boot is told as one](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1382) — **os-xgs-npu**, 20 Dec
 <!-- merged ends -->
