@@ -149,10 +149,10 @@ Questions about the XGS drivers are best asked in [the project's Discussions](ht
 ## Recently merged
 
 <!-- merged starts -->
-- [The Arabic of 191 new strings: the owner survey, plan 3.11, the status light and the held RADIUS clients](https://github.com/AbdelmonemAwad/opnsense-arabic/pull/108) — **opnsense-arabic**, 21 Dec
-- [website, relay: wrangler named at one exact version, which Dependabot moves](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1389) — **os-xgs-npu**, 21 Dec
-- [README: what the project is first, installing before the measurements](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1387) — **os-xgs-npu**, 21 Dec
-- [Release 0.2.0-alpha.4.3](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1385) — **os-xgs-npu**, 20 Dec
-- [bringup.sh: NetAgent waited for up to 120 s, not 40](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1383) — **os-xgs-npu**, 20 Dec
-- [reporter: an update that stopped before this boot is told as one](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1382) — **os-xgs-npu**, 20 Dec
+- [update.py: an update of a release published minutes ago waits for the release's signed module (issue 1417)](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1420) — **os-xgs-npu**, 22 Dec
+- [Two strings in Arabic: os-xgs-npu's update that waits for its release's module](https://github.com/AbdelmonemAwad/opnsense-arabic/pull/111) — **opnsense-arabic**, 22 Dec
+- [install.sh: fetches the kernel's sources once where the library has no module and the one kept runs](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1419) — **os-xgs-npu**, 22 Dec
+- [reporter.py: a failed update whose driver was not rebuilt carries the build log's end (for #1417)](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1418) — **os-xgs-npu**, 22 Dec
+- [plugins.py: sync() starts its runner under the start lock, as start() does (#1411)](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1416) — **os-xgs-npu**, 22 Dec
+- [Self-check kit regenerated: cron looked for by its pid file, not by its name](https://github.com/AbdelmonemAwad/os-filetypes/pull/17) — **os-filetypes** and 6 more, 22 Dec
 <!-- merged ends -->
