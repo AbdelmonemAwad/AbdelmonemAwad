@@ -149,10 +149,10 @@ Questions about the XGS drivers are best asked in [the project's Discussions](ht
 ## Recently merged
 
 <!-- merged starts -->
+- [README: Redders03 among the contributors](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1460) — **os-xgs-npu**, 25 Dec
 - [Release 0.2.0-alpha.5](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1456) — **os-xgs-npu**, 23 Dec
 - [Unreleased: #1452, and the test that guards it](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1455) — **os-xgs-npu**, 23 Dec
 - [Unreleased: the six merges of 2026-12-23, and the tests that guard #1447, #1448 and #1450](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1453) — **os-xgs-npu**, 23 Dec
 - [kernel-follow.sh: sources that cannot be had for a module kept for its kernel are notices](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1448) — **os-xgs-npu**, 23 Dec
 - [fastpath-monit.sh, verify.sh: the heartbeat octep does not ask on vendor version 21 is said, not alerted for](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1447) — **os-xgs-npu**, 23 Dec
-- [npuep: a coprocessor that comes up late is waited for, within a bring-up window](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1450) — **os-xgs-npu**, 23 Dec
 <!-- merged ends -->
