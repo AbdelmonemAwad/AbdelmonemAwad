@@ -149,10 +149,10 @@ Questions about the XGS drivers are best asked in [the project's Discussions](ht
 ## Recently merged
 
 <!-- merged starts -->
-- [Web categories: a redirect to another server of UT1's own is followed](https://github.com/AbdelmonemAwad/os-blocklists/pull/38) — **os-blocklists**, 26 Dec
-- [Two files with each other's title are swapped, not wrong](https://github.com/AbdelmonemAwad/plex-library-check/pull/3) — **plex-library-check**, 26 Dec
-- [A whole season longer than listed may be another series](https://github.com/AbdelmonemAwad/plex-library-check/pull/2) — **plex-library-check**, 26 Dec
-- [An episode held in a double-length file is not missing](https://github.com/AbdelmonemAwad/plex-library-check/pull/1) — **plex-library-check**, 26 Dec
-- [selfcheck kit: a switch that was not done is done again, and a part may only warn](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1462) — **os-xgs-npu**, 25 Dec
-- [Five strings in Arabic: the self-checks' status and pages, os-modsecurity's part, and os-linkhealth's port-table note](https://github.com/AbdelmonemAwad/opnsense-arabic/pull/116) — **opnsense-arabic**, 25 Dec
+- [feat: job results in words, on the page that started the job](https://github.com/AbdelmonemAwad/cadenza/pull/117) — **cadenza**, 27 Dec
+- [Three driver mends: translated downloads with long frames, the inspection's table, the poll as a heavy load begins](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1490) — **os-xgs-npu**, 27 Dec
+- [security and build: FFmpeg pinned by digest, Vite 6.4.6 and react-router 7.18.8, everything the package carries pinned](https://github.com/AbdelmonemAwad/cadenza/pull/113) — **cadenza**, 27 Dec
+- [Library Desk 0.5: two logs that say why, a slow Transmission, and every library of Plex](https://github.com/AbdelmonemAwad/plex-library-check/pull/9) — **plex-library-check**, 27 Dec
+- [Library Desk 0.4: downloads that were not taken in, torrents, and the other programs](https://github.com/AbdelmonemAwad/plex-library-check/pull/8) — **plex-library-check**, 27 Dec
+- [npuep: nothing is asked of a coprocessor that is gone, so its recovery no longer takes minutes](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1488) — **os-xgs-npu**, 27 Dec
 <!-- merged ends -->
