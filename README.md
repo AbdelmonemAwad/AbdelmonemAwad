@@ -149,10 +149,10 @@ Questions about the XGS drivers are best asked in [the project's Discussions](ht
 ## Recently merged
 
 <!-- merged starts -->
-- [feat: job results in words, on the page that started the job](https://github.com/AbdelmonemAwad/cadenza/pull/117) — **cadenza**, 27 Dec
-- [Three driver mends: translated downloads with long frames, the inspection's table, the poll as a heavy load begins](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1490) — **os-xgs-npu**, 27 Dec
-- [security and build: FFmpeg pinned by digest, Vite 6.4.6 and react-router 7.18.8, everything the package carries pinned](https://github.com/AbdelmonemAwad/cadenza/pull/113) — **cadenza**, 27 Dec
-- [Library Desk 0.5: two logs that say why, a slow Transmission, and every library of Plex](https://github.com/AbdelmonemAwad/plex-library-check/pull/9) — **plex-library-check**, 27 Dec
-- [Library Desk 0.4: downloads that were not taken in, torrents, and the other programs](https://github.com/AbdelmonemAwad/plex-library-check/pull/8) — **plex-library-check**, 27 Dec
-- [npuep: nothing is asked of a coprocessor that is gone, so its recovery no longer takes minutes](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1488) — **os-xgs-npu**, 27 Dec
+- [A blind reset no longer ends a revived connection, and a cut stops every connection it names](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1522) — **os-xgs-npu**, 28 Dec
+- [The menu's XGS section has its icon as wide as the other sections'](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1521) — **os-xgs-npu**, 28 Dec
+- [A late acknowledgement no longer leaves the ports dead, and a recovery ends the Intrusion Detection first](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1517) — **os-xgs-npu**, 28 Dec
+- [Port forwards go into hardware, and a packet capture no longer stops the coprocessor](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1516) — **os-xgs-npu**, 28 Dec
+- [Self-check: look again where the record is damaged or not writable](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1514) — **os-xgs-npu**, 28 Dec
+- [XGS 87 to 138: a lost management link comes back, and a recovery sees to its network agent](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1513) — **os-xgs-npu**, 28 Dec
 <!-- merged ends -->
