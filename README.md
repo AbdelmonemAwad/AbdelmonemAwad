@@ -149,10 +149,10 @@ Questions about the XGS drivers are best asked in [the project's Discussions](ht
 ## Recently merged
 
 <!-- merged starts -->
-- [A blind reset no longer ends a revived connection, and a cut stops every connection it names](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1522) — **os-xgs-npu**, 28 Dec
-- [The menu's XGS section has its icon as wide as the other sections'](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1521) — **os-xgs-npu**, 28 Dec
-- [A late acknowledgement no longer leaves the ports dead, and a recovery ends the Intrusion Detection first](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1517) — **os-xgs-npu**, 28 Dec
-- [Port forwards go into hardware, and a packet capture no longer stops the coprocessor](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1516) — **os-xgs-npu**, 28 Dec
-- [Self-check: look again where the record is damaged or not writable](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1514) — **os-xgs-npu**, 28 Dec
-- [XGS 87 to 138: a lost management link comes back, and a recovery sees to its network agent](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1513) — **os-xgs-npu**, 28 Dec
+- [Tests: each names the pull request of its fix, and a saved configuration is always met half written](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1543) — **os-xgs-npu**, 29 Dec
+- [The XGS 136's page names the right COMPHY lanes for ports 9 to 12](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1541) — **os-xgs-npu**, 29 Dec
+- [A turn on the switch's bus that a program of the coprocessor's left taken is given back, and a console that a cut command held is let go](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1542) — **os-xgs-npu**, 29 Dec
+- [os-openwisp has its first release](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1538) — **os-xgs-npu**, 29 Dec
+- [A network agent that is silent or late is asked on, and a start without front ports is called failed](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1537) — **os-xgs-npu**, 29 Dec
+- [The switch tool takes turns on the bus with the coprocessor's own programs](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1536) — **os-xgs-npu**, 29 Dec
 <!-- merged ends -->
