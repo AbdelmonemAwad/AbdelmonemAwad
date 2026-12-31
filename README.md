@@ -1,8 +1,14 @@
+<!-- top starts -->
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img src="assets/banner-light.svg" alt="Abdelmonem Awad — self-hosted tools for machines that run unattended" width="100%">
+  <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="assets/new-year-dark.svg">
+  <source media="(min-width: 641px) and (prefers-color-scheme: light)" srcset="assets/new-year-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/new-year-narrow-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/new-year-narrow-light.svg">
+  <img src="assets/new-year-light.svg" alt="Abdelmonem Awad - Self-hosted tools for machines that run unattended. os-xgs-npu turns two, December 2024 to December 2026. Thank you to everyone who tested, reported and contributed. Happy New Year 2027." width="100%">
 </picture>
+</p>
+<!-- top ends -->
 
 Hi, I'm Abdelmonem. I build self-hosted software for hardware that is supposed to look after itself — and, lately, drivers for hardware that refuses to be driven at all. Most of it is Python, TypeScript and C, and almost all of it ships in Arabic as well as English, because the people running this hardware do not all read English.
 
@@ -14,7 +20,7 @@ Hi, I'm Abdelmonem. I build self-hosted software for hardware that is supposed t
   <img src="assets/thanks-light.svg" alt="With thanks to the OPNsense project and Deciso, for OPNsense itself, the open firewall this whole project is built on, and for the openness and advice they have given it along the way. os-xgs-npu is an independent project, not affiliated with or endorsed by OPNsense, Deciso or Sophos." width="100%">
 </picture>
 
-Install OPNsense on a Sophos XGS and it boots with **no network interfaces at all**: every front port belongs to a coprocessor behind PCIe, with drivers for Linux and the vendor's own OS only. **[os-xgs-npu](https://github.com/AbdelmonemAwad/os-xgs-npu)** is the FreeBSD drivers and the OPNsense plugin that hand those ports back, then give the coprocessor the firewall's own connections and IPsec, so they no longer cross the host. Two of the six coprocessor families answer now.
+Install OPNsense on a Sophos XGS and it boots with **no network interfaces at all**: every front port belongs to a coprocessor behind PCIe, with drivers for Linux and the vendor's own OS only. **[os-xgs-npu](https://github.com/AbdelmonemAwad/os-xgs-npu)** is the FreeBSD drivers and the OPNsense plugin that hand those ports back, then give the coprocessor the firewall's own connections and IPsec, so they no longer cross the host. Two of the six coprocessor families answer now, and a third, OCTEON TX2, is in the lab while its driver is being written.
 
 **[npuforge.org](https://npuforge.org)** · [the guide](https://npuforge.org/docs/guide/step-by-step/) · [ready-made images](https://npuforge.org/build/) · [releases](https://github.com/AbdelmonemAwad/os-xgs-npu/releases) · [the story](https://npuforge.org/story/) · [videos on YouTube](https://www.youtube.com/@npuforge) · [in Arabic](https://npuforge.org/ar/)
 
@@ -38,10 +44,10 @@ Install OPNsense on a Sophos XGS and it boots with **no network interfaces at al
 
 - **Fast, and still a firewall.** Block lists, JA4 fingerprints, IPsec policies, the Traffic Shaper and the Captive Portal still decide over a connection in hardware, and with Inspect, then hardware, Suricata sees each connection's start before the coprocessor carries the rest.
 - **Two roads onto an appliance.** A ready-made image with every release, or one built to order in the browser, and a guide from nothing to the first sign-in. Updates come from its own page in OPNsense.
-- **Owners run it too.** It is an alpha: the XGS 136 and the XGS 3300 run here, the XGS 87, 107, 126, 2100 and 3100 run for their owners, and every other model installs and checks its own ports, untested until someone reports back. [Tell me how yours goes.](https://github.com/AbdelmonemAwad/os-xgs-npu/issues/new?template=appliance.yml)
-- **It keeps its own score.** Every figure has a page saying how it was measured, and the completion figures went down when the discoveries were found. Both appliances stand at 97 %.
+- **Owners run it too.** The XGS 136 and the XGS 3300 run here, and the XGS 87, 107, 107w, 116, 116w, 126, 2100, 2300 and 3100 run for their owners, [each with a link to the owner's words](https://github.com/AbdelmonemAwad/os-xgs-npu#every-model). Every other model of these two families installs and checks its own ports, untested until someone reports back. The work is still being completed, and the number of each release says the stage it is at. [Tell me how yours goes.](https://github.com/AbdelmonemAwad/os-xgs-npu/issues/new?template=appliance.yml)
+- **It keeps its own score.** Every figure has a page saying how it was measured. The completion figures, on the card above, have gone down as well as up: they fell when the discoveries were found, and again when one appliance was weighed anew.
 
-> The repository went public on 25 September 2026; the work behind it took close to two years.
+> It began in December 2024 with one XGS 136, and the repository went public on 25 September 2026.
 > **[The whole story is on the site.](https://npuforge.org/story/)**
 
 https://github.com/user-attachments/assets/34088171-7f00-4428-b6f5-7cd9e24134f1
@@ -69,7 +75,7 @@ https://github.com/user-attachments/assets/34088171-7f00-4428-b6f5-7cd9e24134f1
 
 ## OPNsense plugins
 
-Twenty-two plugins, BSD-2 licensed and packaged as FreeBSD ports. Each works on its own. With os-xgs-npu installed, their pages join the XGS section of the menu, and the project's own update keeps them current and adds the ones that suit the appliance.
+Twenty-three plugins, BSD-2 licensed and packaged as FreeBSD ports. Each works on its own. With os-xgs-npu installed, their pages join the XGS section of the menu, and the project's own update keeps them current and adds the ones that suit the appliance.
 
 <div align="center">
 
@@ -97,10 +103,11 @@ Twenty-two plugins, BSD-2 licensed and packaged as FreeBSD ports. Each works on 
 | **[os-sflow](https://github.com/AbdelmonemAwad/os-sflow)** | interface counters sent to up to two sFlow collectors, with what the coprocessor forwards included |
 | **[os-pimd](https://github.com/AbdelmonemAwad/os-pimd)** | IPv4 multicast routing between the firewall's networks with pimd (PIM-SM) |
 | **[os-clientless](https://github.com/AbdelmonemAwad/os-clientless)** | browser access to an Apache Guacamole server for one OPNsense group, checked against the firewall's own authentication |
+| **[os-openwisp](https://github.com/AbdelmonemAwad/os-openwisp)** | the access points of an OpenWISP server you run: their health, the state of their configuration and the Wi-Fi clients on them |
 
 </div>
 
-Planned, opened on 16 November: [TLS inspection](https://github.com/AbdelmonemAwad/os-tlsinspect), [sandbox submission](https://github.com/AbdelmonemAwad/os-sandbox) and [OpenWISP](https://github.com/AbdelmonemAwad/os-openwisp).
+Planned, opened on 16 November: [TLS inspection](https://github.com/AbdelmonemAwad/os-tlsinspect) and [sandbox submission](https://github.com/AbdelmonemAwad/os-sandbox).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
@@ -112,8 +119,8 @@ They follow OPNsense's own shape, so they are backed up, upgraded and translated
 
 ## Arabic and right-to-left
 
-- **[opnsense-arabic](https://github.com/AbdelmonemAwad/opnsense-arabic)** — the Arabic translation of the OPNsense 26.7 web interface, the XGS plugins' strings included.
-- **[opnsense-rtl](https://github.com/AbdelmonemAwad/opnsense-rtl)** — right-to-left layout for Arabic and Persian.
+- **[opnsense-arabic](https://github.com/AbdelmonemAwad/opnsense-arabic)** — the Arabic translation of the OPNsense 26.7 web interface, the XGS plugins' strings included. The Arabic of OPNsense's own 13,010 strings has also been in [OPNsense's translation project](https://github.com/opnsense/lang/issues/83) since 30 December.
+- **[opnsense-rtl](https://github.com/AbdelmonemAwad/opnsense-rtl)** — right-to-left layout for Arabic and Persian, [proposed to OPNsense itself](https://github.com/opnsense/core/issues/11481) in December.
 
 npuforge.org has [an Arabic edition](https://npuforge.org/ar/) of its own, and every page the XGS work adds to OPNsense is [photographed in both languages](https://npuforge.org/docs/guide/the-pages/).
 
@@ -136,9 +143,10 @@ Most of my Odoo work is client projects in private repositories. The public part
 - **[filamind-iotbox](https://github.com/deltafabs/filamind-iotbox)** — an Odoo IoT Box image that takes a server URL directly.
 - **[filamind-iot-proxy](https://github.com/deltafabs/filamind-iot-proxy)** — pairing, certificates and a reverse tunnel, on your own machine.
 
-## cadenza
+## On a Synology NAS
 
-**[cadenza](https://github.com/AbdelmonemAwad/cadenza)** curates music libraries on a Synology NAS: acoustic fingerprinting for real duplicates, metadata from several sources, format conversion. It never deletes anything; suspect files go to quarantine.
+- **[cadenza](https://github.com/AbdelmonemAwad/cadenza)** — curates music libraries: acoustic fingerprinting for real duplicates, metadata from several sources, format conversion. It never deletes anything; suspect files go to quarantine.
+- **[nas-mediacontrol](https://github.com/AbdelmonemAwad/nas-mediacontrol)** — one page for the films, series and music on the NAS: finds what is incomplete or only dubbed, and controls Plex, Radarr, Sonarr, Lidarr and Transmission, in twelve languages.
 
 ## What I use
 
