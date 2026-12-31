@@ -21,16 +21,26 @@ Install OPNsense on a Sophos XGS and it boots with **no network interfaces at al
 **[npuforge.org](https://npuforge.org)** · [the guide](https://npuforge.org/docs/guide/step-by-step/) · [ready-made images](https://npuforge.org/build/) · [releases](https://github.com/AbdelmonemAwad/os-xgs-npu/releases) · [the story](https://npuforge.org/story/) · [videos on YouTube](https://www.youtube.com/@npuforge) · [in Arabic](https://npuforge.org/ar/)
 
 <p>
+<a href="https://npuforge.org/docs/guide/the-pages/"><picture>
+  <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="https://npuforge.org/readme/tour/os-xgs-npu-dark.svg">
+  <source media="(min-width: 641px) and (prefers-color-scheme: light)" srcset="https://npuforge.org/readme/tour/os-xgs-npu-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://npuforge.org/readme/tour/os-xgs-npu-narrow-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://npuforge.org/readme/tour/os-xgs-npu-narrow-light.svg">
+  <img src="https://npuforge.org/readme/tour/os-xgs-npu-light.svg" alt="XGS in OPNsense on an XGS 3300: the Overview with its tabs, Ports, IPsec, Offloaded Flows, Updates and Boot Records, one after the other, and under each page what was measured with 1.0.0-beta.1: 38,572,883 connections in two half hours, 926,825 of them in hardware, a stopped coprocessor taken up in 87 s, thousands of connections ended at one moment and every client told within 0.31 s, 919 Mbit/s over PPPoE, an update in 71 s" width="100%">
+</picture></a>
+</p>
+
+<p>
 <picture>
   <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="assets/measured-dark.svg">
   <source media="(min-width: 641px) and (prefers-color-scheme: light)" srcset="assets/measured-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/measured-narrow-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/measured-narrow-light.svg">
-  <img src="assets/measured-light.svg" alt="Measured on the bench. 9,837 Mbit/s: a thousand connections at once through an XGS 3300, its processors 7.8 % busy. 941 Mbit/s through an XGS 136 in hardware with its processors 0.4 % busy, against 19.6 % through the host. 9,019 Mbit/s: sixteen IPsec tunnels at once between two XGS 3300s. 10 frames, not 610,533: what a UDP flood cut in hardware still sent the host. 29 discoveries in the vendor’s own sources, every one measured within three days." width="100%">
+  <img src="assets/measured-light.svg" alt="Measured on the bench. 9,837 Mbit/s: a thousand connections at once through an XGS 3300, its processors 7.8 % busy. 941 Mbit/s through an XGS 136 in hardware with its processors 0.4 % busy, against 19.6 % through the host. 9,019 Mbit/s: sixteen IPsec tunnels at once between two XGS 3300s. 10 frames, not 610,533: what a UDP flood cut in hardware still sent the host. 29 discoveries in the vendor’s own sources, every one measured within three days. 38,572,883 connections in two half hours under full load with the first beta, 21,108,425 through the XGS 136 and 17,464,458 through the XGS 3300." width="100%">
 </picture>
 </p>
 
-<p align="center"><sub>How each was measured: <a href="https://github.com/AbdelmonemAwad/os-xgs-npu/blob/main/docs/measurements/xgs3300-many-2026-10-19.md">9,837 Mbit/s</a> · <a href="https://github.com/AbdelmonemAwad/os-xgs-npu/blob/main/docs/measurements/xgs136-hardware-2026-10-18.md">941 Mbit/s</a> · <a href="https://github.com/AbdelmonemAwad/os-xgs-npu/blob/main/docs/measurements/many-tunnels-3300-2026-10-20.md">9,019 Mbit/s</a> · <a href="https://github.com/AbdelmonemAwad/os-xgs-npu/blob/main/docs/measurements/verdict-2026-10-23.md">10 frames, not 610,533</a> · <a href="https://github.com/AbdelmonemAwad/os-xgs-npu/blob/main/docs/findings/discoveries-2026-10-22.md">29 discoveries</a></sub></p>
+<p align="center"><sub>How each was measured: <a href="https://github.com/AbdelmonemAwad/os-xgs-npu/blob/main/docs/measurements/xgs3300-many-2026-10-19.md">9,837 Mbit/s</a> · <a href="https://github.com/AbdelmonemAwad/os-xgs-npu/blob/main/docs/measurements/xgs136-hardware-2026-10-18.md">941 Mbit/s</a> · <a href="https://github.com/AbdelmonemAwad/os-xgs-npu/blob/main/docs/measurements/many-tunnels-3300-2026-10-20.md">9,019 Mbit/s</a> · <a href="https://github.com/AbdelmonemAwad/os-xgs-npu/blob/main/docs/measurements/verdict-2026-10-23.md">10 frames, not 610,533</a> · <a href="https://github.com/AbdelmonemAwad/os-xgs-npu/blob/main/docs/findings/discoveries-2026-10-22.md">29 discoveries</a> · <a href="https://npuforge.org/docs/measurements/release-check-2026-12-31/">38,572,883 connections</a></sub></p>
 
 - **Fast, and still a firewall.** Block lists, JA4 fingerprints, IPsec policies, the Traffic Shaper and the Captive Portal still decide over a connection in hardware, and with Inspect, then hardware, Suricata sees each connection's start before the coprocessor carries the rest.
 - **Two roads onto an appliance.** A ready-made image with every release, or one built to order in the browser, and a guide from nothing to the first sign-in. Updates come from its own page in OPNsense.
@@ -41,8 +51,10 @@ Install OPNsense on a Sophos XGS and it boots with **no network interfaces at al
 
 <p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://npuforge.org/readme/status-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://npuforge.org/readme/status-light.svg">
+  <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="https://npuforge.org/readme/status-dark.svg">
+  <source media="(min-width: 641px) and (prefers-color-scheme: light)" srcset="https://npuforge.org/readme/status-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://npuforge.org/readme/status-narrow-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://npuforge.org/readme/status-narrow-light.svg">
   <img src="https://npuforge.org/readme/status-light.svg" alt="os-xgs-npu status, drawn by the project itself: the stage it is at, the same features on both appliances side by side — run, partial or not built yet — what has been measured on each, and how far along each one is" width="100%">
 </picture>
 </p>
