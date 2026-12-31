@@ -157,10 +157,10 @@ Questions about the XGS drivers are best asked in [the project's Discussions](ht
 ## Recently merged
 
 <!-- merged starts -->
+- [Ten strings in Arabic: OpenVPN's help texts, reworded where they misled or read badly](https://github.com/AbdelmonemAwad/opnsense-arabic/pull/128) — **opnsense-arabic**, 30 Dec
 - [An XGS 87, 107 or 138 keeps its driver when its front ports stay dark, and restarts](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1554) — **os-xgs-npu**, 30 Dec
 - [Connections through a tunnel go into hardware again, and its header carries the packet's DSCP](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1552) — **os-xgs-npu**, 30 Dec
 - [The table of models says which ones owners run, with a link to each owner's words](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1551) — **os-xgs-npu**, 30 Dec
 - [With os-xgs-npu's newer watchdog the page still says the time of the setting](https://github.com/AbdelmonemAwad/os-watchdog/pull/37) — **os-watchdog**, 30 Dec
 - [A pull request builds the drivers it changes, and no driver is published that its kernel would refuse](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1550) — **os-xgs-npu**, 30 Dec
-- [One reason on the XGS overview in Arabic, as it reads once it names IPsec tunnels](https://github.com/AbdelmonemAwad/opnsense-arabic/pull/127) — **opnsense-arabic**, 30 Dec
 <!-- merged ends -->
