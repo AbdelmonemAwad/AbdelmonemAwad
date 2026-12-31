@@ -20,22 +20,53 @@ Install OPNsense on a Sophos XGS and it boots with **no network interfaces at al
 
 **[npuforge.org](https://npuforge.org)** · [the guide](https://npuforge.org/docs/guide/step-by-step/) · [ready-made images](https://npuforge.org/build/) · [releases](https://github.com/AbdelmonemAwad/os-xgs-npu/releases) · [the story](https://npuforge.org/story/) · [videos on YouTube](https://www.youtube.com/@npuforge) · [in Arabic](https://npuforge.org/ar/)
 
-<div align="center">
+<p>
+<picture>
+  <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="assets/measured-dark.svg">
+  <source media="(min-width: 641px) and (prefers-color-scheme: light)" srcset="assets/measured-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/measured-narrow-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/measured-narrow-light.svg">
+  <img src="assets/measured-light.svg" alt="Measured on the bench. 9,837 Mbit/s: a thousand connections at once through an XGS 3300, its processors 7.8 % busy. 941 Mbit/s through an XGS 136 in hardware with its processors 0.4 % busy, against 19.6 % through the host. 9,019 Mbit/s: sixteen IPsec tunnels at once between two XGS 3300s. 10 frames, not 610,533: what a UDP flood cut in hardware still sent the host. 29 discoveries in the vendor’s own sources, every one measured within three days." width="100%">
+</picture>
+</p>
 
-| Measured | |
-|:---:|:---|
-| **[9,837 Mbit/s](https://github.com/AbdelmonemAwad/os-xgs-npu/blob/main/docs/measurements/xgs3300-many-2026-10-19.md)** | a thousand connections through an XGS 3300, its processors 7.8 % busy |
-| **[941 Mbit/s](https://github.com/AbdelmonemAwad/os-xgs-npu/blob/main/docs/measurements/xgs136-hardware-2026-10-18.md)** | through an XGS 136 in hardware at 0.4 %, against 19.6 % through the host |
-| **[9,019 Mbit/s](https://github.com/AbdelmonemAwad/os-xgs-npu/blob/main/docs/measurements/many-tunnels-3300-2026-10-20.md)** | sixteen IPsec tunnels at once between two XGS 3300s |
-| **[10 frames, not 610,533](https://github.com/AbdelmonemAwad/os-xgs-npu/blob/main/docs/measurements/verdict-2026-10-23.md)** | what a UDP flood cut in hardware still sent the host |
-| **[29 discoveries](https://github.com/AbdelmonemAwad/os-xgs-npu/blob/main/docs/findings/discoveries-2026-10-22.md)** | in the vendor's own sources, every one measured within three days |
-
-</div>
+<p align="center"><sub>How each was measured: <a href="https://github.com/AbdelmonemAwad/os-xgs-npu/blob/main/docs/measurements/xgs3300-many-2026-10-19.md">9,837 Mbit/s</a> · <a href="https://github.com/AbdelmonemAwad/os-xgs-npu/blob/main/docs/measurements/xgs136-hardware-2026-10-18.md">941 Mbit/s</a> · <a href="https://github.com/AbdelmonemAwad/os-xgs-npu/blob/main/docs/measurements/many-tunnels-3300-2026-10-20.md">9,019 Mbit/s</a> · <a href="https://github.com/AbdelmonemAwad/os-xgs-npu/blob/main/docs/measurements/verdict-2026-10-23.md">10 frames, not 610,533</a> · <a href="https://github.com/AbdelmonemAwad/os-xgs-npu/blob/main/docs/findings/discoveries-2026-10-22.md">29 discoveries</a></sub></p>
 
 - **Fast, and still a firewall.** Block lists, JA4 fingerprints, IPsec policies, the Traffic Shaper and the Captive Portal still decide over a connection in hardware, and with Inspect, then hardware, Suricata sees each connection's start before the coprocessor carries the rest.
 - **Two roads onto an appliance.** A ready-made image with every release, or one built to order in the browser, and a guide from nothing to the first sign-in. Updates come from its own page in OPNsense.
 - **Owners run it too.** The XGS 136 and the XGS 3300 run here, and the XGS 87, 107, 107w, 116, 116w, 126, 2100, 2300 and 3100 run for their owners, [each with a link to the owner's words](https://github.com/AbdelmonemAwad/os-xgs-npu#every-model). Every other model of these two families installs and checks its own ports, untested until someone reports back. The work is still being completed, and the number of each release says the stage it is at. [Tell me how yours goes.](https://github.com/AbdelmonemAwad/os-xgs-npu/issues/new?template=appliance.yml)
-- **It keeps its own score.** Every figure has a page saying how it was measured. The completion figures, on the card further down, have gone down as well as up: they fell when the discoveries were found, and again when one appliance was weighed anew.
+- **It keeps its own score.** Every figure has a page saying how it was measured. The completion figures, on the card below, have gone down as well as up: they fell when the discoveries were found, and again when one appliance was weighed anew.
+
+### Where each appliance stands
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://npuforge.org/readme/status-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://npuforge.org/readme/status-light.svg">
+  <img src="https://npuforge.org/readme/status-light.svg" alt="os-xgs-npu status, drawn by the project itself: the stage it is at, the same features on both appliances side by side — run, partial or not built yet — what has been measured on each, and how far along each one is" width="100%">
+</picture>
+</p>
+
+### How each family is driven
+
+<p>
+<picture>
+  <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="assets/paths-dark.svg">
+  <source media="(min-width: 641px) and (prefers-color-scheme: light)" srcset="assets/paths-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/paths-narrow-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/paths-narrow-light.svg">
+  <img src="assets/paths-light.svg" alt="How an XGS 3300 is driven, layer by layer: OPNsense on the host, eight virtual functions, the handshake and its facilities, eight SDP rings with an interrupt each, the CN83XX fast path with a table of two million connections, and the front ports, twelve and the module’s four. How an XGS 136 is driven, layer by layer: OPNsense on the host, the npuep kernel module, five facilities behind a PCIe window, four transmit queues and the coprocessor’s doorbells, the Marvell CN9131, and fourteen front ports" width="100%">
+</picture>
+</p>
+
+### Two years of evenings
+
+> It began in December 2024 with one XGS 136, and the repository went public on 25 September 2026.
+> **[The whole story is on the site.](https://npuforge.org/story/)**
+
+https://github.com/user-attachments/assets/34088171-7f00-4428-b6f5-7cd9e24134f1
+
+<p align="center"><sub>The same film in full quality, with captions, <a href="https://www.youtube.com/watch?v=dABSIGbQ5IE">on YouTube</a>.</sub></p>
 
 <p>
 <picture>
@@ -46,49 +77,6 @@ Install OPNsense on a Sophos XGS and it boots with **no network interfaces at al
   <img src="assets/thanks-light.svg" alt="With thanks to the OPNsense project and Deciso, for OPNsense itself, the open firewall this whole project is built on, and for the openness and advice they have given it along the way. os-xgs-npu is an independent project, not affiliated with or endorsed by OPNsense, Deciso or Sophos." width="100%">
 </picture>
 </p>
-
-> It began in December 2024 with one XGS 136, and the repository went public on 25 September 2026.
-> **[The whole story is on the site.](https://npuforge.org/story/)**
-
-https://github.com/user-attachments/assets/34088171-7f00-4428-b6f5-7cd9e24134f1
-
-<p align="center"><sub>The same film in full quality, with captions, <a href="https://www.youtube.com/watch?v=dABSIGbQ5IE">on YouTube</a>.</sub></p>
-
-<details>
-<summary><b>Where each appliance stands</b>, feature by feature, drawn by the project itself</summary>
-
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://npuforge.org/readme/status-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://npuforge.org/readme/status-light.svg">
-  <img src="https://npuforge.org/readme/status-light.svg" alt="os-xgs-npu status, drawn by the project itself: the stage it is at, the same features on both appliances side by side — run, partial or not built yet — what has been measured on each, and how far along each one is" width="100%">
-</picture>
-
-</details>
-
-<details>
-<summary><b>How each family is driven</b>, from OPNsense down to the front ports</summary>
-
-<br>
-
-<picture>
-  <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="assets/octeon-dark.svg">
-  <source media="(min-width: 641px) and (prefers-color-scheme: light)" srcset="assets/octeon-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/octeon-narrow-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/octeon-narrow-light.svg">
-  <img src="assets/octeon-light.svg" alt="How an XGS 3300 is driven, layer by layer: OPNsense on the host, eight virtual functions, the handshake and its facilities, eight SDP rings with an interrupt each, the CN83XX fast path with a table of two million connections, and the front ports, twelve and the module’s four" width="100%">
-</picture>
-
-<picture>
-  <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="assets/npu-dark.svg">
-  <source media="(min-width: 641px) and (prefers-color-scheme: light)" srcset="assets/npu-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/npu-narrow-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/npu-narrow-light.svg">
-  <img src="assets/npu-light.svg" alt="How an XGS 136 is driven, layer by layer: OPNsense on the host, the npuep kernel module, five facilities behind a PCIe window, four transmit queues and the coprocessor’s doorbells, the Marvell CN9131, and fourteen front ports" width="100%">
-</picture>
-
-</details>
 
 ## OPNsense plugins
 
@@ -128,11 +116,9 @@ Planned, opened on 16 November: [TLS inspection](https://github.com/AbdelmonemAw
 
 They follow OPNsense's own shape, so they are backed up, upgraded and translated like every other part of the system.
 
-<details>
-<summary><b>How a plugin is built</b>, layer by layer</summary>
+### How a plugin is built
 
-<br>
-
+<p>
 <picture>
   <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
   <source media="(min-width: 641px) and (prefers-color-scheme: light)" srcset="assets/stack-light.svg">
@@ -140,10 +126,19 @@ They follow OPNsense's own shape, so they are backed up, upgraded and translated
   <source media="(prefers-color-scheme: light)" srcset="assets/stack-narrow-light.svg">
   <img src="assets/stack-light.svg" alt="The layers of an OPNsense plugin: the web GUI, the MVC API, configd, a Python backend and FreeBSD, a click going down through them and its answer coming back" width="100%">
 </picture>
-
-</details>
+</p>
 
 ## Arabic and right-to-left
+
+<p>
+<picture>
+  <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="assets/turned-dark.svg">
+  <source media="(min-width: 641px) and (prefers-color-scheme: light)" srcset="assets/turned-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/turned-narrow-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/turned-narrow-light.svg">
+  <img src="assets/turned-light.svg" alt="An OPNsense page that turns round, from left to right to right to left: the menu, the tables and the switches change sides. 13,010 strings of OPNsense in Arabic." width="100%">
+</picture>
+</p>
 
 - **[opnsense-arabic](https://github.com/AbdelmonemAwad/opnsense-arabic)** — the Arabic translation of the OPNsense 26.7 web interface, the XGS plugins' strings included. The Arabic of OPNsense's own 13,010 strings has also been in [OPNsense's translation project](https://github.com/opnsense/lang/issues/83) since 30 December.
 - **[opnsense-rtl](https://github.com/AbdelmonemAwad/opnsense-rtl)** — right-to-left layout for Arabic and Persian, [proposed to OPNsense itself](https://github.com/opnsense/core/issues/11481) in December.
@@ -151,6 +146,16 @@ They follow OPNsense's own shape, so they are backed up, upgraded and translated
 npuforge.org has [an Arabic edition](https://npuforge.org/ar/) of its own, and every page the XGS work adds to OPNsense is [photographed in both languages](https://npuforge.org/docs/guide/the-pages/).
 
 ## FilaMind — Klipper and Moonraker
+
+<p>
+<picture>
+  <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="assets/printing-dark.svg">
+  <source media="(min-width: 641px) and (prefers-color-scheme: light)" srcset="assets/printing-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/printing-narrow-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/printing-narrow-light.svg">
+  <img src="assets/printing-light.svg" alt="FilaMind, a self-hosted suite for Klipper and Moonraker, in six pieces: a 3D printer lays a vase layer by layer." width="100%">
+</picture>
+</p>
 
 [FilaMind](https://github.com/filamind-app) is an open-source, self-hosted suite for makers running Klipper and Moonraker.
 
