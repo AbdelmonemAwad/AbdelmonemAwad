@@ -200,10 +200,10 @@ Questions about the XGS drivers are best asked in [the project's Discussions](ht
 ## Recently merged
 
 <!-- merged starts -->
-- [Ten strings in Arabic: OpenVPN's help texts, reworded where they misled or read badly](https://github.com/AbdelmonemAwad/opnsense-arabic/pull/128) — **opnsense-arabic**, 30 Dec
-- [An XGS 87, 107 or 138 keeps its driver when its front ports stay dark, and restarts](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1554) — **os-xgs-npu**, 30 Dec
-- [Connections through a tunnel go into hardware again, and its header carries the packet's DSCP](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1552) — **os-xgs-npu**, 30 Dec
-- [The table of models says which ones owners run, with a link to each owner's words](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1551) — **os-xgs-npu**, 30 Dec
-- [With os-xgs-npu's newer watchdog the page still says the time of the setting](https://github.com/AbdelmonemAwad/os-watchdog/pull/37) — **os-watchdog**, 30 Dec
-- [A pull request builds the drivers it changes, and no driver is published that its kernel would refuse](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1550) — **os-xgs-npu**, 30 Dec
+- [Good hardware, a second life: the project's goal in the README and on the site, in motion](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1566) — **os-xgs-npu**, 31 Dec
+- [Release notes and README: the models that run, named as the table of every model has them](https://github.com/AbdelmonemAwad/xgs-image-builder/pull/91) — **xgs-image-builder**, 31 Dec
+- [The check of 1.0.0-beta.1 on a page of its own, the pages in motion on the site, and the README's picture in the reader's theme](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1564) — **os-xgs-npu**, 31 Dec
+- [Release 1.0.0-beta.1](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1563) — **os-xgs-npu**, 31 Dec
+- [README: the pages, the measurements and the status card as moving pictures](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1562) — **os-xgs-npu**, 31 Dec
+- [XGS: Overview: the fast-path counters are read from their own answer](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1561) — **os-xgs-npu**, 31 Dec
 <!-- merged ends -->
