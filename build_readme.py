@@ -33,9 +33,11 @@ NEW_YEAR = ("2026-12-28", "2027-01-05")
 # in a paragraph, so that the text under the picture keeps its distance
 USUAL = """<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img src="assets/banner-light.svg" alt="Abdelmonem Awad — self-hosted tools for machines that run unattended" width="100%">
+  <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(min-width: 641px) and (prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-narrow-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-narrow-light.svg">
+  <img src="assets/banner-light.svg" alt="Abdelmonem Awad - Self-hosted tools for machines that run unattended. FreeBSD drivers, OPNsense plugins, Klipper, Odoo, Arabic &amp; RTL." width="100%">
 </picture>
 </p>"""
 # the wide pictures first: a reader who chose one of GitHub's themes gets the first of that theme

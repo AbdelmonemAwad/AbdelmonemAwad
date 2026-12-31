@@ -10,25 +10,15 @@
 </p>
 <!-- top ends -->
 
-Hi, I'm Abdelmonem. I build self-hosted software for hardware that is supposed to look after itself — and, lately, drivers for hardware that refuses to be driven at all. Most of it is Python, TypeScript and C, and almost all of it ships in Arabic as well as English, because the people running this hardware do not all read English.
+Hi, I'm Abdelmonem. I build self-hosted software for hardware that is supposed to look after itself — and, lately, drivers for hardware that refuses to be driven at all. Almost all of it ships in Arabic as well as English, because the people running this hardware do not all read English.
+
+**[Firewalls](#os-xgs-npu--reclaiming-a-family-of-firewalls)** · **[OPNsense plugins](#opnsense-plugins)** · **[Arabic and right-to-left](#arabic-and-right-to-left)** · **[Klipper](#filamind--klipper-and-moonraker)** · **[Odoo](#odoo)** · **[Synology](#on-a-synology-nas)** · **[Recently merged](#recently-merged)**
 
 ## os-xgs-npu — reclaiming a family of firewalls
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/thanks-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/thanks-light.svg">
-  <img src="assets/thanks-light.svg" alt="With thanks to the OPNsense project and Deciso, for OPNsense itself, the open firewall this whole project is built on, and for the openness and advice they have given it along the way. os-xgs-npu is an independent project, not affiliated with or endorsed by OPNsense, Deciso or Sophos." width="100%">
-</picture>
 
 Install OPNsense on a Sophos XGS and it boots with **no network interfaces at all**: every front port belongs to a coprocessor behind PCIe, with drivers for Linux and the vendor's own OS only. **[os-xgs-npu](https://github.com/AbdelmonemAwad/os-xgs-npu)** is the FreeBSD drivers and the OPNsense plugin that hand those ports back, then give the coprocessor the firewall's own connections and IPsec, so they no longer cross the host. Two of the six coprocessor families answer now, and a third, OCTEON TX2, is in the lab while its driver is being written.
 
 **[npuforge.org](https://npuforge.org)** · [the guide](https://npuforge.org/docs/guide/step-by-step/) · [ready-made images](https://npuforge.org/build/) · [releases](https://github.com/AbdelmonemAwad/os-xgs-npu/releases) · [the story](https://npuforge.org/story/) · [videos on YouTube](https://www.youtube.com/@npuforge) · [in Arabic](https://npuforge.org/ar/)
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://npuforge.org/readme/status-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://npuforge.org/readme/status-light.svg">
-  <img src="https://npuforge.org/readme/status-light.svg" alt="os-xgs-npu status, drawn by the project itself: the stage it is at, the same features on both appliances side by side — run, partial or not built yet — what has been measured on each, and how far along each one is" width="100%">
-</picture>
 
 <div align="center">
 
@@ -45,7 +35,17 @@ Install OPNsense on a Sophos XGS and it boots with **no network interfaces at al
 - **Fast, and still a firewall.** Block lists, JA4 fingerprints, IPsec policies, the Traffic Shaper and the Captive Portal still decide over a connection in hardware, and with Inspect, then hardware, Suricata sees each connection's start before the coprocessor carries the rest.
 - **Two roads onto an appliance.** A ready-made image with every release, or one built to order in the browser, and a guide from nothing to the first sign-in. Updates come from its own page in OPNsense.
 - **Owners run it too.** The XGS 136 and the XGS 3300 run here, and the XGS 87, 107, 107w, 116, 116w, 126, 2100, 2300 and 3100 run for their owners, [each with a link to the owner's words](https://github.com/AbdelmonemAwad/os-xgs-npu#every-model). Every other model of these two families installs and checks its own ports, untested until someone reports back. The work is still being completed, and the number of each release says the stage it is at. [Tell me how yours goes.](https://github.com/AbdelmonemAwad/os-xgs-npu/issues/new?template=appliance.yml)
-- **It keeps its own score.** Every figure has a page saying how it was measured. The completion figures, on the card above, have gone down as well as up: they fell when the discoveries were found, and again when one appliance was weighed anew.
+- **It keeps its own score.** Every figure has a page saying how it was measured. The completion figures, on the card further down, have gone down as well as up: they fell when the discoveries were found, and again when one appliance was weighed anew.
+
+<p>
+<picture>
+  <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="assets/thanks-dark.svg">
+  <source media="(min-width: 641px) and (prefers-color-scheme: light)" srcset="assets/thanks-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/thanks-narrow-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/thanks-narrow-light.svg">
+  <img src="assets/thanks-light.svg" alt="With thanks to the OPNsense project and Deciso, for OPNsense itself, the open firewall this whole project is built on, and for the openness and advice they have given it along the way. os-xgs-npu is an independent project, not affiliated with or endorsed by OPNsense, Deciso or Sophos." width="100%">
+</picture>
+</p>
 
 > It began in December 2024 with one XGS 136, and the repository went public on 25 September 2026.
 > **[The whole story is on the site.](https://npuforge.org/story/)**
@@ -55,20 +55,37 @@ https://github.com/user-attachments/assets/34088171-7f00-4428-b6f5-7cd9e24134f1
 <p align="center"><sub>The same film in full quality, with captions, <a href="https://www.youtube.com/watch?v=dABSIGbQ5IE">on YouTube</a>.</sub></p>
 
 <details>
-<summary>How each family is driven</summary>
+<summary><b>Where each appliance stands</b>, feature by feature, drawn by the project itself</summary>
 
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/octeon-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/octeon-light.svg">
-  <img src="assets/octeon-light.svg" alt="The Cavium path: OPNsense host, eight virtual functions, handshake and facilities, eight SDP rings, the CN83XX fast path, twelve front ports" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://npuforge.org/readme/status-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://npuforge.org/readme/status-light.svg">
+  <img src="https://npuforge.org/readme/status-light.svg" alt="os-xgs-npu status, drawn by the project itself: the stage it is at, the same features on both appliances side by side — run, partial or not built yet — what has been measured on each, and how far along each one is" width="100%">
+</picture>
+
+</details>
+
+<details>
+<summary><b>How each family is driven</b>, from OPNsense down to the front ports</summary>
+
+<br>
+
+<picture>
+  <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="assets/octeon-dark.svg">
+  <source media="(min-width: 641px) and (prefers-color-scheme: light)" srcset="assets/octeon-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/octeon-narrow-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/octeon-narrow-light.svg">
+  <img src="assets/octeon-light.svg" alt="How an XGS 3300 is driven, layer by layer: OPNsense on the host, eight virtual functions, the handshake and its facilities, eight SDP rings with an interrupt each, the CN83XX fast path with a table of two million connections, and the front ports, twelve and the module’s four" width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/npu-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/npu-light.svg">
-  <img src="assets/npu-light.svg" alt="The Marvell path: OPNsense host, npuep module, PCIe BAR, one queue pair, the CN9131 coprocessor, fourteen front ports" width="100%">
+  <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="assets/npu-dark.svg">
+  <source media="(min-width: 641px) and (prefers-color-scheme: light)" srcset="assets/npu-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/npu-narrow-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/npu-narrow-light.svg">
+  <img src="assets/npu-light.svg" alt="How an XGS 136 is driven, layer by layer: OPNsense on the host, the npuep kernel module, five facilities behind a PCIe window, four transmit queues and the coprocessor’s doorbells, the Marvell CN9131, and fourteen front ports" width="100%">
 </picture>
 
 </details>
@@ -77,45 +94,54 @@ https://github.com/user-attachments/assets/34088171-7f00-4428-b6f5-7cd9e24134f1
 
 Twenty-three plugins, BSD-2 licensed and packaged as FreeBSD ports. Each works on its own. With os-xgs-npu installed, their pages join the XGS section of the menu, and the project's own update keeps them current and adds the ones that suit the appliance.
 
-<div align="center">
-
-| Plugin | What it does |
-|:---:|:---|
-| **[os-linkhealth](https://github.com/AbdelmonemAwad/os-linkhealth)** | names the cable or transceiver that is going bad, before the link drops |
-| **[os-netreport](https://github.com/AbdelmonemAwad/os-netreport)** | scheduled network reports by email or as a file, and alerts by email, webhook or ntfy, in the GUI's language |
-| **[os-frontpanel](https://github.com/AbdelmonemAwad/os-frontpanel)** | the appliance's LCD and buttons, through LCDproc |
-| **[os-fanctl](https://github.com/AbdelmonemAwad/os-fanctl)** | fan control and every readable temperature sensor |
-| **[os-theme-xgs](https://github.com/AbdelmonemAwad/os-theme-xgs)** | XGS Silicon: a light, a dark and an automatic theme, Arabic included |
-| **[os-kernelfollow](https://github.com/AbdelmonemAwad/os-kernelfollow)** | rebuilds an out-of-tree driver for the new kernel before an update's reboot |
-| **[os-watchdog](https://github.com/AbdelmonemAwad/os-watchdog)** | arms the host's hardware watchdog, and reads why it last reset |
-| **[os-fallbackcrypto](https://github.com/AbdelmonemAwad/os-fallbackcrypto)** | chooses the kernel's crypto driver for the tunnels the host carries itself |
-| **[os-blocklists](https://github.com/AbdelmonemAwad/os-blocklists)** | address, DNS, country, JA4 and web-category block lists on one page, with command-and-control connections cut in hardware |
-| **[os-portguard](https://github.com/AbdelmonemAwad/os-portguard)** | Layer 2 rules: a device blocked by its MAC address, and an optional isolation of one that reaches a command-and-control list |
-| **[os-trafficpriority](https://github.com/AbdelmonemAwad/os-trafficpriority)** | priority classes for chosen traffic, kept in the coprocessor's and the switch's own queues |
-| **[os-appcontrol](https://github.com/AbdelmonemAwad/os-appcontrol)** | names the application behind each connection with nDPI, and blocks it, cut in hardware first |
-| **[os-useridentity](https://github.com/AbdelmonemAwad/os-useridentity)** | who is behind an address, from Active Directory, RADIUS and the captive portal, as pf tables per user and group |
-| **[os-quota](https://github.com/AbdelmonemAwad/os-quota)** | volume and time quotas per host, enforced by a block at the limit |
-| **[os-modsecurity](https://github.com/AbdelmonemAwad/os-modsecurity)** | a web application firewall for published sites: ModSecurity and the OWASP Core Rule Set |
-| **[os-configaudit](https://github.com/AbdelmonemAwad/os-configaudit)** | a read-only audit of the firewall's configuration against 26 checks, with a score and a link to the page that fixes each finding |
-| **[os-whoisonline](https://github.com/AbdelmonemAwad/os-whoisonline)** | one table of who is connected through the captive portal, OpenVPN, IPsec and WireGuard, and a disconnect where the service has one |
-| **[os-hotspotpolicy](https://github.com/AbdelmonemAwad/os-hotspotpolicy)** | one policy per captive portal zone, for where its clients may go and a download and upload limit per client |
-| **[os-filetypes](https://github.com/AbdelmonemAwad/os-filetypes)** | programs, scripts, archives, macro documents, PDFs and Android packages allowed, logged or blocked by Suricata rules it writes |
-| **[os-sflow](https://github.com/AbdelmonemAwad/os-sflow)** | interface counters sent to up to two sFlow collectors, with what the coprocessor forwards included |
-| **[os-pimd](https://github.com/AbdelmonemAwad/os-pimd)** | IPv4 multicast routing between the firewall's networks with pimd (PIM-SM) |
-| **[os-clientless](https://github.com/AbdelmonemAwad/os-clientless)** | browser access to an Apache Guacamole server for one OPNsense group, checked against the firewall's own authentication |
-| **[os-openwisp](https://github.com/AbdelmonemAwad/os-openwisp)** | the access points of an OpenWISP server you run: their health, the state of their configuration and the Wi-Fi clients on them |
-
-</div>
+| Plugin&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | What it does |
+|:---|:---|
+| **On the appliance** | *the box itself, its driver and its look* |
+| [os-linkhealth](https://github.com/AbdelmonemAwad/os-linkhealth) | names the cable or transceiver that is going bad, before the link drops |
+| [os-fanctl](https://github.com/AbdelmonemAwad/os-fanctl) | fan control and every readable temperature sensor |
+| [os-frontpanel](https://github.com/AbdelmonemAwad/os-frontpanel) | the appliance's LCD and buttons, through LCDproc |
+| [os-watchdog](https://github.com/AbdelmonemAwad/os-watchdog) | arms the host's hardware watchdog, and reads why it last reset |
+| [os-kernelfollow](https://github.com/AbdelmonemAwad/os-kernelfollow) | rebuilds an out-of-tree driver for the new kernel before an update's reboot |
+| [os-fallbackcrypto](https://github.com/AbdelmonemAwad/os-fallbackcrypto) | chooses the kernel's crypto driver for the tunnels the host carries itself |
+| [os-theme-xgs](https://github.com/AbdelmonemAwad/os-theme-xgs) | XGS Silicon: a light, a dark and an automatic theme, Arabic included |
+| **Protection** | *what may pass, and what is cut in hardware* |
+| [os-blocklists](https://github.com/AbdelmonemAwad/os-blocklists) | address, DNS, country, JA4 and web-category lists, command-and-control cut in hardware |
+| [os-appcontrol](https://github.com/AbdelmonemAwad/os-appcontrol) | names the application behind each connection with nDPI, and blocks it, cut in hardware first |
+| [os-filetypes](https://github.com/AbdelmonemAwad/os-filetypes) | programs, archives, macro documents, PDFs and more, allowed, logged or blocked by Suricata |
+| [os-portguard](https://github.com/AbdelmonemAwad/os-portguard) | blocks a device by its MAC address, and can isolate one that reaches a command-and-control list |
+| [os-modsecurity](https://github.com/AbdelmonemAwad/os-modsecurity) | a web application firewall for published sites: ModSecurity and the OWASP Core Rule Set |
+| [os-configaudit](https://github.com/AbdelmonemAwad/os-configaudit) | 26 read-only checks of the firewall's configuration, a score, and a link to each fix |
+| **People and guests** | *who is there, and how much they may use* |
+| [os-useridentity](https://github.com/AbdelmonemAwad/os-useridentity) | who is behind an address, from Active Directory, RADIUS and the captive portal, as pf tables |
+| [os-whoisonline](https://github.com/AbdelmonemAwad/os-whoisonline) | everyone connected by captive portal, OpenVPN, IPsec and WireGuard, in one table |
+| [os-hotspotpolicy](https://github.com/AbdelmonemAwad/os-hotspotpolicy) | one policy per captive portal zone: where its clients may go, and how fast each may be |
+| [os-quota](https://github.com/AbdelmonemAwad/os-quota) | volume and time quotas per host, enforced by a block at the limit |
+| [os-clientless](https://github.com/AbdelmonemAwad/os-clientless) | browser access to an Apache Guacamole server for one OPNsense group |
+| **Traffic and reports** | *what goes where, and what it looked like* |
+| [os-trafficpriority](https://github.com/AbdelmonemAwad/os-trafficpriority) | priority classes for chosen traffic, in the coprocessor's and the switch's own queues |
+| [os-netreport](https://github.com/AbdelmonemAwad/os-netreport) | scheduled reports by email or as a file, and alerts by email, webhook or ntfy |
+| [os-sflow](https://github.com/AbdelmonemAwad/os-sflow) | interface counters for up to two sFlow collectors, what the coprocessor forwards included |
+| [os-pimd](https://github.com/AbdelmonemAwad/os-pimd) | IPv4 multicast routing between the firewall's networks with pimd (PIM-SM) |
+| [os-openwisp](https://github.com/AbdelmonemAwad/os-openwisp) | an OpenWISP server's access points: health, state of configuration and Wi-Fi clients |
 
 Planned, opened on 16 November: [TLS inspection](https://github.com/AbdelmonemAwad/os-tlsinspect) and [sandbox submission](https://github.com/AbdelmonemAwad/os-sandbox).
 
+They follow OPNsense's own shape, so they are backed up, upgraded and translated like every other part of the system.
+
+<details>
+<summary><b>How a plugin is built</b>, layer by layer</summary>
+
+<br>
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
-  <img src="assets/stack-light.svg" alt="Plugin layers: web GUI, MVC API, configd, Python backend, FreeBSD" width="100%">
+  <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <source media="(min-width: 641px) and (prefers-color-scheme: light)" srcset="assets/stack-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-narrow-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-narrow-light.svg">
+  <img src="assets/stack-light.svg" alt="The layers of an OPNsense plugin: the web GUI, the MVC API, configd, a Python backend and FreeBSD, a click going down through them and its answer coming back" width="100%">
 </picture>
 
-They follow OPNsense's own shape, so they are backed up, upgraded and translated like every other part of the system.
+</details>
 
 ## Arabic and right-to-left
 
