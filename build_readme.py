@@ -1,4 +1,6 @@
-"""Refresh the "Recently merged" block in README.md.
+"""Refresh the top picture and the "Recently merged" block in README.md.
+
+The top picture is the usual banner, or the new year's for the days of NEW_YEAR.
 
 Lists the newest merged pull requests this account wrote in public
 repositories, leaving out housekeeping. Run by
@@ -11,7 +13,7 @@ import re
 import urllib.error
 import urllib.parse
 import urllib.request
-from datetime import datetime
+from datetime import datetime, timezone
 
 AUTHOR = "AbdelmonemAwad"
 COUNT = 6
@@ -24,6 +26,23 @@ DOCS = re.compile(r"\.md$|^docs/|\.(png|jpe?g|gif|svg)$")
 
 README = pathlib.Path(__file__).parent / "README.md"
 START, END = "<!-- merged starts -->", "<!-- merged ends -->"
+TOP_START, TOP_END = "<!-- top starts -->", "<!-- top ends -->"
+
+# shown from the first day on, gone on the second: the days the project's own READMEs show theirs
+NEW_YEAR = ("2026-12-28", "2027-01-05")
+USUAL = """<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img src="assets/banner-light.svg" alt="Abdelmonem Awad — self-hosted tools for machines that run unattended" width="100%">
+</picture>"""
+# the wide pictures first: a reader who chose one of GitHub's themes gets the first of that theme
+GREETING = """<picture>
+  <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="assets/new-year-dark.svg">
+  <source media="(min-width: 641px) and (prefers-color-scheme: light)" srcset="assets/new-year-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/new-year-narrow-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/new-year-narrow-light.svg">
+  <img src="assets/new-year-light.svg" alt="Abdelmonem Awad - Self-hosted tools for machines that run unattended. os-xgs-npu turns two, December 2024 to December 2026. Thank you to everyone who tested, reported and contributed. Happy New Year 2027." width="100%">
+</picture>"""
 
 
 def get(url):
@@ -90,7 +109,23 @@ def escape(text):
     return text.replace("<", "&lt;").replace(">", "&gt;")
 
 
+def put(start, end, block):
+    text = README.read_text(encoding="utf-8")
+    updated = re.sub(re.escape(start) + r".*?" + re.escape(end), lambda _: f"{start}\n{block}\n{end}", text, flags=re.S)
+    if updated == text:
+        return False
+    README.write_text(updated, encoding="utf-8", newline="\n")
+    return True
+
+
+def top(day=None):
+    day = day or datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    return GREETING if NEW_YEAR[0] <= day < NEW_YEAR[1] else USUAL
+
+
 def main():
+    # before the search, so that a rate limit does not keep the greeting up
+    print("top picture changed" if put(TOP_START, TOP_END, top()) else "top picture as it was")
     try:
         rows = merged()
     except urllib.error.HTTPError as error:
@@ -107,12 +142,7 @@ def main():
         where = f"**{row['repo']}**" + (f" and {row['more']} more" if row["more"] else "")
         lines.append(f"- [{escape(row['title'])}]({row['url']}) — {where}, {day}")
 
-    block = f"{START}\n" + "\n".join(lines) + f"\n{END}"
-    text = README.read_text(encoding="utf-8")
-    updated = re.sub(re.escape(START) + r".*?" + re.escape(END), lambda _: block, text, flags=re.S)
-
-    if updated != text:
-        README.write_text(updated, encoding="utf-8")
+    if put(START, END, "\n".join(lines)):
         print(f"updated {len(lines)} entries")
     else:
         print("no change")
