@@ -30,19 +30,24 @@ TOP_START, TOP_END = "<!-- top starts -->", "<!-- top ends -->"
 
 # shown from the first day on, gone on the second: the days the project's own READMEs show theirs
 NEW_YEAR = ("2026-12-28", "2027-01-05")
-USUAL = """<picture>
+# in a paragraph, so that the text under the picture keeps its distance
+USUAL = """<p>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
   <img src="assets/banner-light.svg" alt="Abdelmonem Awad — self-hosted tools for machines that run unattended" width="100%">
-</picture>"""
+</picture>
+</p>"""
 # the wide pictures first: a reader who chose one of GitHub's themes gets the first of that theme
-GREETING = """<picture>
+GREETING = """<p>
+<picture>
   <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="assets/new-year-dark.svg">
   <source media="(min-width: 641px) and (prefers-color-scheme: light)" srcset="assets/new-year-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/new-year-narrow-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/new-year-narrow-light.svg">
   <img src="assets/new-year-light.svg" alt="Abdelmonem Awad - Self-hosted tools for machines that run unattended. os-xgs-npu turns two, December 2024 to December 2026. Thank you to everyone who tested, reported and contributed. Happy New Year 2027." width="100%">
-</picture>"""
+</picture>
+</p>"""
 
 
 def get(url):
