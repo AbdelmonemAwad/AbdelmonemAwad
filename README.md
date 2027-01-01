@@ -200,10 +200,10 @@ Questions about the XGS drivers are best asked in [the project's Discussions](ht
 ## Recently merged
 
 <!-- merged starts -->
-- [Good hardware, a second life: the project's goal in the README and on the site, in motion](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1566) — **os-xgs-npu**, 31 Dec
-- [Release notes and README: the models that run, named as the table of every model has them](https://github.com/AbdelmonemAwad/xgs-image-builder/pull/91) — **xgs-image-builder**, 31 Dec
-- [The check of 1.0.0-beta.1 on a page of its own, the pages in motion on the site, and the README's picture in the reader's theme](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1564) — **os-xgs-npu**, 31 Dec
-- [Release 1.0.0-beta.1](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1563) — **os-xgs-npu**, 31 Dec
-- [README: the pages, the measurements and the status card as moving pictures](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1562) — **os-xgs-npu**, 31 Dec
-- [XGS: Overview: the fast-path counters are read from their own answer](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1561) — **os-xgs-npu**, 31 Dec
+- [XGS: Offloaded Flows on an XGS 87 to 138: the protocol of a connection, and the port it arrives on](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1617) — **os-xgs-npu**, 01 Jan
+- [Arabic for Link Health: a port whose broken frames nobody counts](https://github.com/AbdelmonemAwad/opnsense-arabic/pull/138) — **opnsense-arabic**, 01 Jan
+- [The site on a narrow phone: the front page and the news no wider than the screen](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1616) — **os-xgs-npu**, 01 Jan
+- [A file name with damaged letters does not stop the look at the torrents (0.9.2)](https://github.com/AbdelmonemAwad/nas-mediacontrol/pull/18) — **nas-mediacontrol**, 01 Jan
+- [The site in Arabic: seven guide pages brought up to date, dates kept whole, the contact page's width](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1614) — **os-xgs-npu**, 01 Jan
+- [The first look at all torrents does not slow down with Transmission (0.9.1)](https://github.com/AbdelmonemAwad/nas-mediacontrol/pull/17) — **nas-mediacontrol**, 01 Jan
 <!-- merged ends -->
