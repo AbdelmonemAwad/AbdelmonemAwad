@@ -86,10 +86,13 @@ ICONS = {
     "book": '<path d="M12 6c-2-1.800-5-2.300-9-2v14.500c4-.3 7 .2 9 2 2-1.800 5-2.300 9-2V4c-4-.3-7 .2-9 2z"/><path d="M12 6v14.500"/><path class="p" d="M6 9h3M15 9h3M6 13h3M15 13h3"/>',
     "play": '<rect x="1.500" y="4.500" width="21" height="15" rx="4"/><path class="h o" d="M10 8.800v6.400l5.300-3.200z" fill="currentColor"/>',
     "chat": '<path d="M3 4.500h18v12H11l-5 4v-4H3z"/>' + dot(8, 10.5) + dot(12, 10.5, delay=.4) + dot(16, 10.5, delay=.8),
+    "bell": '<g class="ring"><path d="M12 3a6 6 0 0 0-6 6c0 5.500-2.500 7-2.500 7h17S18 14.500 18 9a6 6 0 0 0-6-6z"/><path d="M12 1.500V3"/></g><path class="p" d="M10 19.500a2.200 2.200 0 0 0 4 0"/>',
+    "star": '<path class="h o" d="M12 2.600l2.900 5.900 6.500.9-4.700 4.600 1.100 6.400L12 17.400l-5.800 3 1.100-6.400L2.600 9.400l6.500-.9z" fill="currentColor" fill-opacity=".25"/>',
     "heart": '<path class="h o" d="M12 20.500C5 15.500 2.500 12 2.500 8.300a4.800 4.800 0 0 1 9.500-1.500 4.800 4.800 0 0 1 9.500 1.500c0 3.700-2.500 7.200-9.500 12.200z" fill="currentColor" fill-opacity=".25"/>',
 }
 EXTRA = (".needle{transform-origin:12px 14px;animation:needle 4s ease-in-out infinite}@keyframes needle{0%,100%{transform:none}50%{transform:rotate(-70deg)}}"
-         ".turn{animation:turn 4s ease-in-out infinite}@keyframes turn{0%,100%{transform:none}50%{transform:scaleX(.15)}}")
+         ".turn{animation:turn 4s ease-in-out infinite}@keyframes turn{0%,100%{transform:none}50%{transform:scaleX(.15)}}"
+         ".ring{transform-origin:12px 2px;animation:ring 3.200s ease-in-out infinite}@keyframes ring{0%,45%,100%{transform:none}6%,22%{transform:rotate(13deg)}14%,30%{transform:rotate(-13deg)}37%{transform:rotate(5deg)}}")
 
 GROUPS = [("On the appliance", "teal"), ("Protection", "orange"), ("People and guests", "gold"), ("Traffic and reports", "green")]
 PLUGINS = [
@@ -145,9 +148,17 @@ VIDEOS = [
     ("user-guide", "The user guide, every page explained", "https://www.youtube.com/watch?v=uOoiefU1Il4"),
 ]
 
+# what a visitor can do for the work, free of charge
+SUPPORT = [
+    ("subscribe", "bell", "orange", "Follow along on YouTube", "Guides, releases and real measurements.", "Subscribing is free and supports the work.",
+     "Subscribe", "https://www.youtube.com/@npuforge?sub_confirmation=1"),
+    ("star", "star", "gold", "Star what helped you", "If one of these projects was useful", "to you, a star helps others find it.",
+     "Star", "https://github.com/AbdelmonemAwad?tab=repositories"),
+]
+
 
 def head(w, h, label, icon=""):
-    extra = EXTRA if "needle" in icon or "turn" in icon else ""
+    extra = EXTRA if re.search("needle|turn|ring", icon) else ""
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{html.escape(label)}"><style>{CSS}{extra}</style>'
 
 
@@ -206,6 +217,35 @@ def video(file, title, order):
     (OUT / f"video-{file}.svg").write_text(out, encoding="utf-8", newline="\n")
 
 
+def call(file, ic, colour, title, one, two, action, order):
+    """A wide card with a button, and the same card for a phone."""
+    for theme, t in THEMES.items():
+        c, ink = t[colour], t["well"] if theme == "dark" else "#ffffff"
+        for suffix, w, h, x, y, bx, by, big in (("", 416, 96, 72, 58, 304, 15, 44), ("-narrow", 308, 138, 14, 66, 198, 15, 34)):
+            box = f'x="1" y="1" width="{w - 2}" height="{h - 2}" rx="10"'
+            out = head(w, h, f"{title}. {one} {two}", ICONS[ic])
+            out += f'<defs><linearGradient id="b" x2="0" y2="1"><stop stop-color="{t["b"]}"/><stop offset="1" stop-color="{t["a"]}"/></linearGradient></defs>'
+            out += f'<rect {box} fill="url(#b)" stroke="{t["line"]}" stroke-width="1.2"/>'
+            out += f'<rect class="w" {box} pathLength="1" fill="none" stroke="{c}" stroke-width="2" style="animation-delay:{order * 1.6:g}s"/>'
+            out += f'<rect x="14" y="14" width="{big}" height="{big}" rx="9" fill="{c}" fill-opacity=".14"/>' + icon(ic, 14 + big * .2, 14 + big * .2, big * .6, c)
+            if suffix:
+                # the button goes under the text, where a thumb finds it
+                bx, by, head_x, head_y = 14, 99, 58, 37
+            else:
+                head_x, head_y = 72, 34
+            out += text(head_x, head_y, title, 17, 700, t["fg"]) + text(x, y, one, 13.5, 400, t["sub"]) + text(x, y + 18, two, 13.5, 400, t["sub"])
+            bw = 96 if not suffix else 280
+            out += f'<rect x="{bx}" y="{by}" width="{bw}" height="{28 if not suffix else 26}" rx="{14 if not suffix else 13}" fill="{c}"/>'
+            out += text(bx + bw / 2, by + (18.8 if not suffix else 17.6), action, 13, 700, ink, ' text-anchor="middle"') + "</svg>"
+            (OUT / f"{file}{suffix}-{theme}.svg").write_text(out, encoding="utf-8", newline="\n")
+
+
+def four(file, width, alt):
+    wide, end = "(min-width: 641px) and ", '">'
+    rows = [f'<source media="{m}(prefers-color-scheme: {t})" srcset="assets/tiles/{file}{s}-{t}.svg{end}' for m, s in ((wide, ""), ("", "-narrow")) for t in ("dark", "light")]
+    return f'<picture>{"".join(rows)}<img src="assets/tiles/{file}-light.svg" width="{width}" alt="{html.escape(alt)}"></picture>'
+
+
 def pair(file, width, alt):
     return (f'<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/{file}-dark.svg">'
             f'<img src="assets/tiles/{file}-light.svg" width="{width}" alt="{html.escape(alt)}"></picture>')
@@ -250,6 +290,12 @@ def main():
         video(file, title, i)
         rows.append(f'<a href="{url}"><img src="assets/tiles/video-{file}.svg" width="276" alt="Video: {html.escape(title)}"></a>')
     put("videos", rows)
+
+    rows = []
+    for i, (file, ic, colour, title, one, two, action, url) in enumerate(SUPPORT):
+        call(file, ic, colour, title, one, two, action, i)
+        rows.append(f'<a href="{url}">{four(file, 416, f"{title}. {one} {two}")}</a>')
+    put("support", rows)
 
 
 if __name__ == "__main__":

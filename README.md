@@ -53,6 +53,8 @@ The project is in beta. Nine of the ten models it has a driver for have run it, 
 
 **[Where each appliance stands](https://npuforge.org/status/)** · [How it works](https://npuforge.org/docs/guide/how-it-works/) · [Releases](https://github.com/AbdelmonemAwad/os-xgs-npu/releases) · [The story](https://npuforge.org/story/) · [The site in Arabic](https://npuforge.org/ar/) · [Tell me how yours goes](https://github.com/AbdelmonemAwad/os-xgs-npu/issues/new?template=appliance.yml)
 
+## Watch and support
+
 <!-- videos starts -->
 <p align="center">
 <a href="https://www.youtube.com/watch?v=dABSIGbQ5IE"><img src="assets/tiles/video-evenings.svg" width="276" alt="Video: Two years of evenings, the story of the project"></a>
@@ -60,6 +62,13 @@ The project is in beta. Nine of the ten models it has a driver for have run it, 
 <a href="https://www.youtube.com/watch?v=uOoiefU1Il4"><img src="assets/tiles/video-user-guide.svg" width="276" alt="Video: The user guide, every page explained"></a>
 </p>
 <!-- videos ends -->
+
+<!-- support starts -->
+<p align="center">
+<a href="https://www.youtube.com/@npuforge?sub_confirmation=1"><picture><source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="assets/tiles/subscribe-dark.svg"><source media="(min-width: 641px) and (prefers-color-scheme: light)" srcset="assets/tiles/subscribe-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/subscribe-narrow-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/tiles/subscribe-narrow-light.svg"><img src="assets/tiles/subscribe-light.svg" width="416" alt="Follow along on YouTube. Guides, releases and real measurements. Subscribing is free and supports the work."></picture></a>
+<a href="https://github.com/AbdelmonemAwad?tab=repositories"><picture><source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="assets/tiles/star-dark.svg"><source media="(min-width: 641px) and (prefers-color-scheme: light)" srcset="assets/tiles/star-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/star-narrow-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/tiles/star-narrow-light.svg"><img src="assets/tiles/star-light.svg" width="416" alt="Star what helped you. If one of these projects was useful to you, a star helps others find it."></picture></a>
+</p>
+<!-- support ends -->
 
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/thanks-narrow-dark.svg"><img src="assets/thanks-narrow-light.svg" width="416" alt="With thanks to the OPNsense project and Deciso, for OPNsense itself, the open firewall this whole project is built on, and for the openness and advice they have given it along the way. os-xgs-npu is an independent project, not affiliated with or endorsed by OPNsense, Deciso or Sophos."></picture>
