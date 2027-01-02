@@ -10,15 +10,22 @@
 </p>
 <!-- top ends -->
 
-Hi, I'm Abdelmonem. I build self-hosted software for hardware that is supposed to look after itself — and, lately, drivers for hardware that refuses to be driven at all. Almost all of it ships in Arabic as well as English, because the people running this hardware do not all read English.
+I'm an independent Egyptian software developer based in the United Arab Emirates. I write drivers and self-hosted software for hardware that is meant to look after itself, and almost all of it ships in Arabic as well as English.
 
-**[Firewalls](#os-xgs-npu--reclaiming-a-family-of-firewalls)** · **[OPNsense plugins](#opnsense-plugins)** · **[Arabic and right-to-left](#arabic-and-right-to-left)** · **[Klipper](#filamind--klipper-and-moonraker)** · **[Odoo](#odoo)** · **[Synology](#on-a-synology-nas)** · **[Recently merged](#recently-merged)**
+<!-- buttons starts -->
+<p align="center">
+<a href="https://npuforge.org"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/go-npuforge-org-dark.svg"><img src="assets/tiles/go-npuforge-org-light.svg" width="136" alt="npuforge.org"></picture></a>
+<a href="https://npuforge.org/build/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/go-ready-images-dark.svg"><img src="assets/tiles/go-ready-images-light.svg" width="136" alt="Ready images"></picture></a>
+<a href="https://npuforge.org/docs/guide/step-by-step/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/go-user-guide-dark.svg"><img src="assets/tiles/go-user-guide-light.svg" width="136" alt="User guide"></picture></a>
+<a href="https://www.youtube.com/@npuforge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/go-youtube-dark.svg"><img src="assets/tiles/go-youtube-light.svg" width="136" alt="YouTube"></picture></a>
+<a href="https://github.com/AbdelmonemAwad/os-xgs-npu/discussions"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/go-discussions-dark.svg"><img src="assets/tiles/go-discussions-light.svg" width="136" alt="Discussions"></picture></a>
+<a href="https://github.com/sponsors/AbdelmonemAwad"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/go-sponsor-dark.svg"><img src="assets/tiles/go-sponsor-light.svg" width="136" alt="Sponsor"></picture></a>
+</p>
+<!-- buttons ends -->
 
-## os-xgs-npu — reclaiming a family of firewalls
+## os-xgs-npu
 
-Install OPNsense on a Sophos XGS and it boots with **no network interfaces at all**: every front port belongs to a coprocessor behind PCIe, with drivers for Linux and the vendor's own OS only. **[os-xgs-npu](https://github.com/AbdelmonemAwad/os-xgs-npu)** is the FreeBSD drivers and the OPNsense plugin that hand those ports back, then give the coprocessor the firewall's own connections and IPsec, so they no longer cross the host. Two of the six coprocessor families answer now, and a third, OCTEON TX2, is in the lab while its driver is being written.
-
-**[npuforge.org](https://npuforge.org)** · [the guide](https://npuforge.org/docs/guide/step-by-step/) · [ready-made images](https://npuforge.org/build/) · [releases](https://github.com/AbdelmonemAwad/os-xgs-npu/releases) · [the story](https://npuforge.org/story/) · [videos on YouTube](https://www.youtube.com/@npuforge) · [in Arabic](https://npuforge.org/ar/)
+Install OPNsense on a Sophos XGS and it boots with **no network interfaces at all**, because every front port belongs to a coprocessor whose maker documents none of it. **[os-xgs-npu](https://github.com/AbdelmonemAwad/os-xgs-npu)** is the FreeBSD drivers and the OPNsense plugin that hand those ports back, and then let the coprocessor carry the firewall's own connections and IPsec. Good hardware goes back to work before it becomes e-waste.
 
 <p>
 <a href="https://npuforge.org/docs/guide/the-pages/"><picture>
@@ -42,170 +49,116 @@ Install OPNsense on a Sophos XGS and it boots with **no network interfaces at al
 
 <p align="center"><sub>How each was measured: <a href="https://github.com/AbdelmonemAwad/os-xgs-npu/blob/main/docs/measurements/xgs3300-many-2026-10-19.md">9,837 Mbit/s</a> · <a href="https://github.com/AbdelmonemAwad/os-xgs-npu/blob/main/docs/measurements/xgs136-hardware-2026-10-18.md">941 Mbit/s</a> · <a href="https://github.com/AbdelmonemAwad/os-xgs-npu/blob/main/docs/measurements/many-tunnels-3300-2026-10-20.md">9,019 Mbit/s</a> · <a href="https://github.com/AbdelmonemAwad/os-xgs-npu/blob/main/docs/measurements/verdict-2026-10-23.md">10 frames, not 610,533</a> · <a href="https://github.com/AbdelmonemAwad/os-xgs-npu/blob/main/docs/findings/discoveries-2026-10-22.md">29 discoveries</a> · <a href="https://npuforge.org/docs/measurements/release-check-2026-12-31/">38,572,883 connections</a></sub></p>
 
-- **Fast, and still a firewall.** Block lists, JA4 fingerprints, IPsec policies, the Traffic Shaper and the Captive Portal still decide over a connection in hardware, and with Inspect, then hardware, Suricata sees each connection's start before the coprocessor carries the rest.
-- **Two roads onto an appliance.** A ready-made image with every release, or one built to order in the browser, and a guide from nothing to the first sign-in. Updates come from its own page in OPNsense.
-- **Owners run it too.** The XGS 136 and the XGS 3300 run here, and the XGS 87, 107, 107w, 116, 116w, 126, 2100, 2300 and 3100 run for their owners, [each with a link to the owner's words](https://github.com/AbdelmonemAwad/os-xgs-npu#every-model). Every other model of these two families installs and checks its own ports, untested until someone reports back. The work is still being completed, and the number of each release says the stage it is at. [Tell me how yours goes.](https://github.com/AbdelmonemAwad/os-xgs-npu/issues/new?template=appliance.yml)
-- **It keeps its own score.** Every figure has a page saying how it was measured. The completion figures, on the card below, have gone down as well as up: they fell when the discoveries were found, and again when one appliance was weighed anew.
+The project is in beta. Nine of the ten models it has a driver for have run it, two here and seven at their owners', [each with a link to the owner's words](https://github.com/AbdelmonemAwad/os-xgs-npu#every-model). The driver for the large enterprise models is being written and is in no release yet.
 
-### Where each appliance stands
+**[Where each appliance stands](https://npuforge.org/status/)** · [How it works](https://npuforge.org/docs/guide/how-it-works/) · [Releases](https://github.com/AbdelmonemAwad/os-xgs-npu/releases) · [The story](https://npuforge.org/story/) · [The site in Arabic](https://npuforge.org/ar/) · [Tell me how yours goes](https://github.com/AbdelmonemAwad/os-xgs-npu/issues/new?template=appliance.yml)
 
-<p>
-<picture>
-  <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="https://npuforge.org/readme/status-dark.svg">
-  <source media="(min-width: 641px) and (prefers-color-scheme: light)" srcset="https://npuforge.org/readme/status-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="https://npuforge.org/readme/status-narrow-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://npuforge.org/readme/status-narrow-light.svg">
-  <img src="https://npuforge.org/readme/status-light.svg" alt="os-xgs-npu status, drawn by the project itself: the stage it is at, the same features on both appliances side by side — run, partial or not built yet — what has been measured on each, and how far along each one is" width="100%">
-</picture>
+## Watch and support
+
+<!-- videos starts -->
+<p align="center">
+<a href="https://www.youtube.com/watch?v=dABSIGbQ5IE"><img src="assets/tiles/video-evenings.svg" width="276" alt="Video: Two years of evenings, the story of the project"></a>
+<a href="https://www.youtube.com/watch?v=7RAb6eiNvtw"><img src="assets/tiles/video-first-beta.svg" width="276" alt="Video: The first beta of OPNsense on Sophos XGS, and OPNsense in Arabic"></a>
+<a href="https://www.youtube.com/watch?v=uOoiefU1Il4"><img src="assets/tiles/video-user-guide.svg" width="276" alt="Video: The user guide, every page explained"></a>
 </p>
+<!-- videos ends -->
 
-### How each family is driven
-
-<p>
-<picture>
-  <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="assets/paths-dark.svg">
-  <source media="(min-width: 641px) and (prefers-color-scheme: light)" srcset="assets/paths-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/paths-narrow-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/paths-narrow-light.svg">
-  <img src="assets/paths-light.svg" alt="How an XGS 3300 is driven, layer by layer: OPNsense on the host, eight virtual functions, the handshake and its facilities, eight SDP rings with an interrupt each, the CN83XX fast path with a table of two million connections, and the front ports, twelve and the module’s four. How an XGS 136 is driven, layer by layer: OPNsense on the host, the npuep kernel module, five facilities behind a PCIe window, four transmit queues and the coprocessor’s doorbells, the Marvell CN9131, and fourteen front ports" width="100%">
-</picture>
+<!-- support starts -->
+<p align="center">
+<a href="https://www.youtube.com/@npuforge?sub_confirmation=1"><picture><source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="assets/tiles/subscribe-dark.svg"><source media="(min-width: 641px) and (prefers-color-scheme: light)" srcset="assets/tiles/subscribe-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/subscribe-narrow-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/tiles/subscribe-narrow-light.svg"><img src="assets/tiles/subscribe-light.svg" width="416" alt="Follow along on YouTube. Guides, releases and real measurements. Subscribing is free and supports the work."></picture></a>
+<a href="https://github.com/AbdelmonemAwad?tab=repositories"><picture><source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="assets/tiles/star-dark.svg"><source media="(min-width: 641px) and (prefers-color-scheme: light)" srcset="assets/tiles/star-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/star-narrow-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/tiles/star-narrow-light.svg"><img src="assets/tiles/star-light.svg" width="416" alt="Star what helped you. If one of these projects was useful to you, a star helps others find it."></picture></a>
 </p>
+<!-- support ends -->
 
-### Two years of evenings
-
-> It began in December 2024 with one XGS 136, and the repository went public on 25 September 2026.
-> **[The whole story is on the site.](https://npuforge.org/story/)**
-
-https://github.com/user-attachments/assets/34088171-7f00-4428-b6f5-7cd9e24134f1
-
-<p align="center"><sub>The same film in full quality, with captions, <a href="https://www.youtube.com/watch?v=dABSIGbQ5IE">on YouTube</a>.</sub></p>
-
-<p>
-<picture>
-  <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="assets/thanks-dark.svg">
-  <source media="(min-width: 641px) and (prefers-color-scheme: light)" srcset="assets/thanks-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/thanks-narrow-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/thanks-narrow-light.svg">
-  <img src="assets/thanks-light.svg" alt="With thanks to the OPNsense project and Deciso, for OPNsense itself, the open firewall this whole project is built on, and for the openness and advice they have given it along the way. os-xgs-npu is an independent project, not affiliated with or endorsed by OPNsense, Deciso or Sophos." width="100%">
-</picture>
-</p>
-
-<p>
-<a href="https://www.holistec.co.nz"><picture>
-  <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="assets/sponsor-dark.svg">
-  <source media="(min-width: 641px) and (prefers-color-scheme: light)" srcset="assets/sponsor-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/sponsor-narrow-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/sponsor-narrow-light.svg">
-  <img src="assets/sponsor-light.svg" alt="Proudly sponsored by Holistec Systems (www.holistec.co.nz) - mike@holistec.co.nz" width="100%">
-</picture></a>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/thanks-narrow-dark.svg"><img src="assets/thanks-narrow-light.svg" width="416" alt="With thanks to the OPNsense project and Deciso, for OPNsense itself, the open firewall this whole project is built on, and for the openness and advice they have given it along the way. os-xgs-npu is an independent project, not affiliated with or endorsed by OPNsense, Deciso or Sophos."></picture>
+<a href="https://www.holistec.co.nz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sponsor-narrow-dark.svg"><img src="assets/sponsor-narrow-light.svg" width="416" alt="Proudly sponsored by Holistec Systems (www.holistec.co.nz) - mike@holistec.co.nz"></picture></a>
 </p>
 
 ## OPNsense plugins
 
-Twenty-three plugins, BSD-2 licensed and packaged as FreeBSD ports. Each works on its own. With os-xgs-npu installed, their pages join the XGS section of the menu, and the project's own update keeps them current and adds the ones that suit the appliance.
+Twenty-three plugins under BSD-2-Clause. Each works on its own, and beside os-xgs-npu they join its section of the menu and are kept current by its updates.
 
-| Plugin&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | What it does |
-|:---|:---|
-| **On the appliance** | *the box itself, its driver and its look* |
-| [os-linkhealth](https://github.com/AbdelmonemAwad/os-linkhealth) | names the cable or transceiver that is going bad, before the link drops |
-| [os-fanctl](https://github.com/AbdelmonemAwad/os-fanctl) | fan control and every readable temperature sensor |
-| [os-frontpanel](https://github.com/AbdelmonemAwad/os-frontpanel) | the appliance's LCD and buttons, through LCDproc |
-| [os-watchdog](https://github.com/AbdelmonemAwad/os-watchdog) | arms the host's hardware watchdog, and reads why it last reset |
-| [os-kernelfollow](https://github.com/AbdelmonemAwad/os-kernelfollow) | rebuilds an out-of-tree driver for the new kernel before an update's reboot |
-| [os-fallbackcrypto](https://github.com/AbdelmonemAwad/os-fallbackcrypto) | chooses the kernel's crypto driver for the tunnels the host carries itself |
-| [os-theme-xgs](https://github.com/AbdelmonemAwad/os-theme-xgs) | XGS Silicon: a light, a dark and an automatic theme, Arabic included |
-| **Protection** | *what may pass, and what is cut in hardware* |
-| [os-blocklists](https://github.com/AbdelmonemAwad/os-blocklists) | address, DNS, country, JA4 and web-category lists, command-and-control cut in hardware |
-| [os-appcontrol](https://github.com/AbdelmonemAwad/os-appcontrol) | names the application behind each connection with nDPI, and blocks it, cut in hardware first |
-| [os-filetypes](https://github.com/AbdelmonemAwad/os-filetypes) | programs, archives, macro documents, PDFs and more, allowed, logged or blocked by Suricata |
-| [os-portguard](https://github.com/AbdelmonemAwad/os-portguard) | blocks a device by its MAC address, and can isolate one that reaches a command-and-control list |
-| [os-modsecurity](https://github.com/AbdelmonemAwad/os-modsecurity) | a web application firewall for published sites: ModSecurity and the OWASP Core Rule Set |
-| [os-configaudit](https://github.com/AbdelmonemAwad/os-configaudit) | 26 read-only checks of the firewall's configuration, a score, and a link to each fix |
-| **People and guests** | *who is there, and how much they may use* |
-| [os-useridentity](https://github.com/AbdelmonemAwad/os-useridentity) | who is behind an address, from Active Directory, RADIUS and the captive portal, as pf tables |
-| [os-whoisonline](https://github.com/AbdelmonemAwad/os-whoisonline) | everyone connected by captive portal, OpenVPN, IPsec and WireGuard, in one table |
-| [os-hotspotpolicy](https://github.com/AbdelmonemAwad/os-hotspotpolicy) | one policy per captive portal zone: where its clients may go, and how fast each may be |
-| [os-quota](https://github.com/AbdelmonemAwad/os-quota) | volume and time quotas per host, enforced by a block at the limit |
-| [os-clientless](https://github.com/AbdelmonemAwad/os-clientless) | browser access to an Apache Guacamole server for one OPNsense group |
-| **Traffic and reports** | *what goes where, and what it looked like* |
-| [os-trafficpriority](https://github.com/AbdelmonemAwad/os-trafficpriority) | priority classes for chosen traffic, in the coprocessor's and the switch's own queues |
-| [os-netreport](https://github.com/AbdelmonemAwad/os-netreport) | scheduled reports by email or as a file, and alerts by email, webhook or ntfy |
-| [os-sflow](https://github.com/AbdelmonemAwad/os-sflow) | interface counters for up to two sFlow collectors, what the coprocessor forwards included |
-| [os-pimd](https://github.com/AbdelmonemAwad/os-pimd) | IPv4 multicast routing between the firewall's networks with pimd (PIM-SM) |
-| [os-openwisp](https://github.com/AbdelmonemAwad/os-openwisp) | an OpenWISP server's access points: health, state of configuration and Wi-Fi clients |
-
-Planned, opened on 16 November: [TLS inspection](https://github.com/AbdelmonemAwad/os-tlsinspect) and [sandbox submission](https://github.com/AbdelmonemAwad/os-sandbox).
-
-They follow OPNsense's own shape, so they are backed up, upgraded and translated like every other part of the system.
-
-### How a plugin is built
-
-<p>
+<p align="center">
 <picture>
-  <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <source media="(min-width: 641px) and (prefers-color-scheme: light)" srcset="assets/stack-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-narrow-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack-narrow-light.svg">
-  <img src="assets/stack-light.svg" alt="The layers of an OPNsense plugin: the web GUI, the MVC API, configd, a Python backend and FreeBSD, a click going down through them and its answer coming back" width="100%">
+  <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="assets/tiles/key-dark.svg">
+  <source media="(min-width: 641px) and (prefers-color-scheme: light)" srcset="assets/tiles/key-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tiles/key-narrow-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/tiles/key-narrow-light.svg">
+  <img src="assets/tiles/key-light.svg" alt="Four groups: on the appliance, protection, people and guests, traffic and reports">
 </picture>
 </p>
 
-## Arabic and right-to-left
+<!-- plugins starts -->
+<p align="center">
+<a href="https://github.com/AbdelmonemAwad/os-linkhealth"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/os-linkhealth-dark.svg"><img src="assets/tiles/os-linkhealth-light.svg" width="136" alt="os-linkhealth: spots a failing cable before the link drops"></picture></a>
+<a href="https://github.com/AbdelmonemAwad/os-fanctl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/os-fanctl-dark.svg"><img src="assets/tiles/os-fanctl-light.svg" width="136" alt="os-fanctl: fan control and every temperature sensor"></picture></a>
+<a href="https://github.com/AbdelmonemAwad/os-frontpanel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/os-frontpanel-dark.svg"><img src="assets/tiles/os-frontpanel-light.svg" width="136" alt="os-frontpanel: the appliance&#x27;s LCD and its buttons"></picture></a>
+<a href="https://github.com/AbdelmonemAwad/os-watchdog"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/os-watchdog-dark.svg"><img src="assets/tiles/os-watchdog-light.svg" width="136" alt="os-watchdog: resets a hung host, and reads why"></picture></a>
+<a href="https://github.com/AbdelmonemAwad/os-kernelfollow"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/os-kernelfollow-dark.svg"><img src="assets/tiles/os-kernelfollow-light.svg" width="136" alt="os-kernelfollow: rebuilds a driver for the new kernel"></picture></a>
+<a href="https://github.com/AbdelmonemAwad/os-fallbackcrypto"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/os-fallbackcrypto-dark.svg"><img src="assets/tiles/os-fallbackcrypto-light.svg" width="136" alt="os-fallbackcrypto: the kernel&#x27;s crypto driver for IPsec"></picture></a>
+<a href="https://github.com/AbdelmonemAwad/os-theme-xgs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/os-theme-xgs-dark.svg"><img src="assets/tiles/os-theme-xgs-light.svg" width="136" alt="os-theme-xgs: a light, a dark and an automatic theme"></picture></a>
+<a href="https://github.com/AbdelmonemAwad/os-blocklists"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/os-blocklists-dark.svg"><img src="assets/tiles/os-blocklists-light.svg" width="136" alt="os-blocklists: IP, DNS, country, JA4 and web categories"></picture></a>
+<a href="https://github.com/AbdelmonemAwad/os-appcontrol"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/os-appcontrol-dark.svg"><img src="assets/tiles/os-appcontrol-light.svg" width="136" alt="os-appcontrol: names an application and blocks it"></picture></a>
+<a href="https://github.com/AbdelmonemAwad/os-filetypes"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/os-filetypes-dark.svg"><img src="assets/tiles/os-filetypes-light.svg" width="136" alt="os-filetypes: logs or blocks files by their type"></picture></a>
+<a href="https://github.com/AbdelmonemAwad/os-portguard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/os-portguard-dark.svg"><img src="assets/tiles/os-portguard-light.svg" width="136" alt="os-portguard: blocks a device by its MAC address"></picture></a>
+<a href="https://github.com/AbdelmonemAwad/os-modsecurity"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/os-modsecurity-dark.svg"><img src="assets/tiles/os-modsecurity-light.svg" width="136" alt="os-modsecurity: a web application firewall for your sites"></picture></a>
+<a href="https://github.com/AbdelmonemAwad/os-configaudit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/os-configaudit-dark.svg"><img src="assets/tiles/os-configaudit-light.svg" width="136" alt="os-configaudit: 26 checks and a score for the configuration"></picture></a>
+<a href="https://github.com/AbdelmonemAwad/os-useridentity"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/os-useridentity-dark.svg"><img src="assets/tiles/os-useridentity-light.svg" width="136" alt="os-useridentity: who is behind an address, as pf tables"></picture></a>
+<a href="https://github.com/AbdelmonemAwad/os-whoisonline"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/os-whoisonline-dark.svg"><img src="assets/tiles/os-whoisonline-light.svg" width="136" alt="os-whoisonline: everyone connected, in one table"></picture></a>
+<a href="https://github.com/AbdelmonemAwad/os-hotspotpolicy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/os-hotspotpolicy-dark.svg"><img src="assets/tiles/os-hotspotpolicy-light.svg" width="136" alt="os-hotspotpolicy: one policy for each captive portal zone"></picture></a>
+<a href="https://github.com/AbdelmonemAwad/os-quota"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/os-quota-dark.svg"><img src="assets/tiles/os-quota-light.svg" width="136" alt="os-quota: volume and time limits per host"></picture></a>
+<a href="https://github.com/AbdelmonemAwad/os-clientless"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/os-clientless-dark.svg"><img src="assets/tiles/os-clientless-light.svg" width="136" alt="os-clientless: browser access to Apache Guacamole"></picture></a>
+<a href="https://github.com/AbdelmonemAwad/os-trafficpriority"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/os-trafficpriority-dark.svg"><img src="assets/tiles/os-trafficpriority-light.svg" width="136" alt="os-trafficpriority: priority classes for chosen traffic"></picture></a>
+<a href="https://github.com/AbdelmonemAwad/os-netreport"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/os-netreport-dark.svg"><img src="assets/tiles/os-netreport-light.svg" width="136" alt="os-netreport: scheduled reports and alerts"></picture></a>
+<a href="https://github.com/AbdelmonemAwad/os-sflow"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/os-sflow-dark.svg"><img src="assets/tiles/os-sflow-light.svg" width="136" alt="os-sflow: port counters for sFlow collectors"></picture></a>
+<a href="https://github.com/AbdelmonemAwad/os-pimd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/os-pimd-dark.svg"><img src="assets/tiles/os-pimd-light.svg" width="136" alt="os-pimd: multicast routing between networks"></picture></a>
+<a href="https://github.com/AbdelmonemAwad/os-openwisp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/os-openwisp-dark.svg"><img src="assets/tiles/os-openwisp-light.svg" width="136" alt="os-openwisp: the access points of an OpenWISP server"></picture></a>
+<a href="https://npuforge.org/plugins/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/all-plugins-dark.svg"><img src="assets/tiles/all-plugins-light.svg" width="136" alt="All plugins: a page for each one, on npuforge.org"></picture></a>
+</p>
+<!-- plugins ends -->
 
-<p>
+Two more are planned, [TLS inspection](https://github.com/AbdelmonemAwad/os-tlsinspect) and [sandbox submission](https://github.com/AbdelmonemAwad/os-sandbox).
+
+## Arabic, printers, Odoo and the NAS
+
+<p align="center">
+<a href="https://github.com/AbdelmonemAwad/opnsense-arabic"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/turned-narrow-dark.svg"><img src="assets/turned-narrow-light.svg" width="416" alt="An OPNsense page that turns round, from left to right to right to left: the menu, the tables and the switches change sides. 13,010 strings of OPNsense in Arabic."></picture></a>
+<a href="https://github.com/filamind-app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/printing-narrow-dark.svg"><img src="assets/printing-narrow-light.svg" width="416" alt="FilaMind, a self-hosted suite for Klipper and Moonraker, in six pieces: a 3D printer lays a vase layer by layer."></picture></a>
+</p>
+
+**[opnsense-arabic](https://github.com/AbdelmonemAwad/opnsense-arabic)** is the Arabic of the whole OPNsense web interface, also handed to [OPNsense's own translation project](https://github.com/opnsense/lang/issues/83). **[opnsense-rtl](https://github.com/AbdelmonemAwad/opnsense-rtl)** turns its layout round for Arabic and Persian, [proposed to OPNsense itself](https://github.com/opnsense/core/issues/11481).
+
+<p align="center">
 <picture>
-  <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="assets/turned-dark.svg">
-  <source media="(min-width: 641px) and (prefers-color-scheme: light)" srcset="assets/turned-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/turned-narrow-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/turned-narrow-light.svg">
-  <img src="assets/turned-light.svg" alt="An OPNsense page that turns round, from left to right to right to left: the menu, the tables and the switches change sides. 13,010 strings of OPNsense in Arabic." width="100%">
+  <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="assets/tiles/key-others-dark.svg">
+  <source media="(min-width: 641px) and (prefers-color-scheme: light)" srcset="assets/tiles/key-others-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tiles/key-others-narrow-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/tiles/key-others-narrow-light.svg">
+  <img src="assets/tiles/key-others-light.svg" alt="Three groups: Klipper printers, Synology NAS, Odoo">
 </picture>
 </p>
 
-- **[opnsense-arabic](https://github.com/AbdelmonemAwad/opnsense-arabic)** — the Arabic translation of the OPNsense 26.7 web interface, the XGS plugins' strings included. The Arabic of OPNsense's own 13,010 strings has also been in [OPNsense's translation project](https://github.com/opnsense/lang/issues/83) since 30 December.
-- **[opnsense-rtl](https://github.com/AbdelmonemAwad/opnsense-rtl)** — right-to-left layout for Arabic and Persian, [proposed to OPNsense itself](https://github.com/opnsense/core/issues/11481) in December.
-
-npuforge.org has [an Arabic edition](https://npuforge.org/ar/) of its own, and every page the XGS work adds to OPNsense is [photographed in both languages](https://npuforge.org/docs/guide/the-pages/).
-
-## FilaMind — Klipper and Moonraker
-
-<p>
-<picture>
-  <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="assets/printing-dark.svg">
-  <source media="(min-width: 641px) and (prefers-color-scheme: light)" srcset="assets/printing-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/printing-narrow-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/printing-narrow-light.svg">
-  <img src="assets/printing-light.svg" alt="FilaMind, a self-hosted suite for Klipper and Moonraker, in six pieces: a 3D printer lays a vase layer by layer." width="100%">
-</picture>
+<!-- others starts -->
+<p align="center">
+<a href="https://github.com/filamind-app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/filamind-dark.svg"><img src="assets/tiles/filamind-light.svg" width="136" alt="FilaMind: the open suite for Klipper and Moonraker"></picture></a>
+<a href="https://github.com/filamind-app/filamind-core"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/filamind-core-dark.svg"><img src="assets/tiles/filamind-core-light.svg" width="136" alt="filamind-core: the TypeScript base, with 19 locales"></picture></a>
+<a href="https://github.com/filamind-app/filamind-flow"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/filamind-flow-dark.svg"><img src="assets/tiles/filamind-flow-light.svg" width="136" alt="filamind-flow: the control panel, flashing and tuning"></picture></a>
+<a href="https://github.com/filamind-app/filamind-screen"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/filamind-screen-dark.svg"><img src="assets/tiles/filamind-screen-light.svg" width="136" alt="filamind-screen: the touch interface on the printer"></picture></a>
+<a href="https://github.com/filamind-app/filamind-3d"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/filamind-3d-dark.svg"><img src="assets/tiles/filamind-3d-light.svg" width="136" alt="filamind-3d: the control page in the browser"></picture></a>
+<a href="https://github.com/filamind-app/filamind-setup"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/filamind-setup-dark.svg"><img src="assets/tiles/filamind-setup-light.svg" width="136" alt="filamind-setup: one installer for the whole suite"></picture></a>
+<a href="https://github.com/filamind-app/filamind-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/filamind-ai-dark.svg"><img src="assets/tiles/filamind-ai-light.svg" width="136" alt="filamind-ai: private AI on a Synology NAS"></picture></a>
+<a href="https://github.com/AbdelmonemAwad/cadenza"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/cadenza-dark.svg"><img src="assets/tiles/cadenza-light.svg" width="136" alt="cadenza: finds real duplicates in a music library"></picture></a>
+<a href="https://github.com/AbdelmonemAwad/nas-mediacontrol"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/nas-mediacontrol-dark.svg"><img src="assets/tiles/nas-mediacontrol-light.svg" width="136" alt="nas-mediacontrol: films, series and music on one page"></picture></a>
+<a href="https://github.com/deltafabs/filamind-iot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/filamind-iot-dark.svg"><img src="assets/tiles/filamind-iot-light.svg" width="136" alt="filamind-iot: an IoT gateway for Odoo 19"></picture></a>
+<a href="https://github.com/deltafabs/filamind-iotbox"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/filamind-iotbox-dark.svg"><img src="assets/tiles/filamind-iotbox-light.svg" width="136" alt="filamind-iotbox: an Odoo IoT Box that takes your server URL"></picture></a>
+<a href="https://github.com/deltafabs/filamind-iot-proxy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/filamind-iot-proxy-dark.svg"><img src="assets/tiles/filamind-iot-proxy-light.svg" width="136" alt="filamind-iot-proxy: pairing, certificates and a reverse tunnel"></picture></a>
 </p>
-
-[FilaMind](https://github.com/filamind-app) is an open-source, self-hosted suite for makers running Klipper and Moonraker.
-
-- **[filamind-core](https://github.com/filamind-app/filamind-core)** — the TypeScript foundation: a Moonraker client, a fail-closed write arbiter, 19 locales.
-- **[filamind-flow](https://github.com/filamind-app/filamind-flow)** — the control panel: firmware flashing, input shaping, TMC tooling.
-- **[filamind-screen](https://github.com/filamind-app/filamind-screen)** — the on-printer touch interface, with Tauri 2.
-- **[filamind-3d](https://github.com/filamind-app/filamind-3d)** — the web control UI.
-- **[filamind-ai](https://github.com/filamind-app/filamind-ai)** — private AI on a Synology NAS, in Arabic and English.
-- **[filamind-setup](https://github.com/filamind-app/filamind-setup)** — one installer, as a CLI and as a widget.
-
-## Odoo
-
-Most of my Odoo work is client projects in private repositories. The public part is the device side:
-
-- **[filamind-iot](https://github.com/deltafabs/filamind-iot)** — a self-hosted IoT gateway addon for Odoo 19.
-- **[filamind-iotbox](https://github.com/deltafabs/filamind-iotbox)** — an Odoo IoT Box image that takes a server URL directly.
-- **[filamind-iot-proxy](https://github.com/deltafabs/filamind-iot-proxy)** — pairing, certificates and a reverse tunnel, on your own machine.
-
-## On a Synology NAS
-
-- **[cadenza](https://github.com/AbdelmonemAwad/cadenza)** — curates music libraries: acoustic fingerprinting for real duplicates, metadata from several sources, format conversion. It never deletes anything; suspect files go to quarantine.
-- **[nas-mediacontrol](https://github.com/AbdelmonemAwad/nas-mediacontrol)** — one page for the films, series and music on the NAS: finds what is incomplete or only dubbed, and controls Plex, Radarr, Sonarr, Lidarr and Transmission, in twelve languages.
+<!-- others ends -->
 
 ## What I use
 
-Python, C for the kernel side, TypeScript and Vue 3, PHP and Volt for OPNsense, Rust where Tauri needs it. Underneath: FreeBSD and its ports tree, Synology DSM 7, Docker, FastAPI and GitHub Actions. iOS and Android apps and the Odoo client work stay in private repositories.
-
-Questions about the XGS drivers are best asked in [the project's Discussions](https://github.com/AbdelmonemAwad/os-xgs-npu/discussions), where the answer stays for the next person. If the XGS work is useful to you, **[sponsoring it](https://github.com/sponsors/AbdelmonemAwad)** pays for the appliances, modules and test gear the next families need.
+Python, C for the kernel side, TypeScript and Vue 3, PHP and Volt for OPNsense, and Rust where Tauri needs it, on FreeBSD, Synology DSM, Docker, FastAPI and GitHub Actions. Mobile apps and client work in Odoo stay in private repositories.
 
 ## Recently merged
 
@@ -214,6 +167,4 @@ Questions about the XGS drivers are best asked in [the project's Discussions](ht
 - [Arabic for Link Health: a port whose broken frames nobody counts](https://github.com/AbdelmonemAwad/opnsense-arabic/pull/138) — **opnsense-arabic**, 01 Jan
 - [The site on a narrow phone: the front page and the news no wider than the screen](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1616) — **os-xgs-npu**, 01 Jan
 - [A file name with damaged letters does not stop the look at the torrents (0.9.2)](https://github.com/AbdelmonemAwad/nas-mediacontrol/pull/18) — **nas-mediacontrol**, 01 Jan
-- [The site in Arabic: seven guide pages brought up to date, dates kept whole, the contact page's width](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1614) — **os-xgs-npu**, 01 Jan
-- [The first look at all torrents does not slow down with Transmission (0.9.1)](https://github.com/AbdelmonemAwad/nas-mediacontrol/pull/17) — **nas-mediacontrol**, 01 Jan
 <!-- merged ends -->
