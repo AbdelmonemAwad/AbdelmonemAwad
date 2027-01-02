@@ -90,6 +90,16 @@ https://github.com/user-attachments/assets/34088171-7f00-4428-b6f5-7cd9e24134f1
 </picture>
 </p>
 
+<p>
+<a href="https://www.holistec.co.nz"><picture>
+  <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="assets/sponsor-dark.svg">
+  <source media="(min-width: 641px) and (prefers-color-scheme: light)" srcset="assets/sponsor-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sponsor-narrow-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/sponsor-narrow-light.svg">
+  <img src="assets/sponsor-light.svg" alt="Proudly sponsored by Holistec Systems (www.holistec.co.nz) - mike@holistec.co.nz" width="100%">
+</picture></a>
+</p>
+
 ## OPNsense plugins
 
 Twenty-three plugins, BSD-2 licensed and packaged as FreeBSD ports. Each works on its own. With os-xgs-npu installed, their pages join the XGS section of the menu, and the project's own update keeps them current and adds the ones that suit the appliance.
