@@ -16,7 +16,7 @@ import urllib.request
 from datetime import datetime, timezone
 
 AUTHOR = "AbdelmonemAwad"
-COUNT = 6
+COUNT = 4
 # titles that describe upkeep rather than a finding
 SKIP = ("docs:", "doc:", "chore:", "ci:", "build:", "style:", "test:", "bump ", "merge ")
 # a pull request that changes only these is the repository's upkeep, whatever its title
