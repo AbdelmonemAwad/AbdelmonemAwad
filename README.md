@@ -163,8 +163,8 @@ Python, C for the kernel side, TypeScript and Vue 3, PHP and Volt for OPNsense, 
 ## Recently merged
 
 <!-- merged starts -->
-- [XGS: Offloaded Flows on an XGS 87 to 138: the protocol of a connection, and the port it arrives on](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1617) — **os-xgs-npu**, 01 Jan
-- [Arabic for Link Health: a port whose broken frames nobody counts](https://github.com/AbdelmonemAwad/opnsense-arabic/pull/138) — **opnsense-arabic**, 01 Jan
-- [The site on a narrow phone: the front page and the news no wider than the screen](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1616) — **os-xgs-npu**, 01 Jan
-- [A file name with damaged letters does not stop the look at the torrents (0.9.2)](https://github.com/AbdelmonemAwad/nas-mediacontrol/pull/18) — **nas-mediacontrol**, 01 Jan
+- [Each release's page opens with a moving picture of its figures, 1.0.0-beta.2's too](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1648) — **os-xgs-npu**, 02 Jan
+- [Release 1.0.0-beta.2](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1646) — **os-xgs-npu**, 02 Jan
+- [Intrusion Detection faster in IPS mode, whole with Divert-to, counted for its port; a LAGG's unused port gives its connections back](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1645) — **os-xgs-npu**, 02 Jan
+- [XGS 2100 to 3300: in hardware, what goes to a machine behind a bridge leaves by the port it is behind now](https://github.com/AbdelmonemAwad/os-xgs-npu/pull/1644) — **os-xgs-npu**, 02 Jan
 <!-- merged ends -->
